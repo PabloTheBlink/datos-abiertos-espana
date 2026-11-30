@@ -1530,23 +1530,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-nh-2026-1666078-ver-detalle-en-contenido-subasta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-266103",
-    "organismo": "Servicio de Gestión Subastas de València - VALENCIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-10-20T18:00:00+02:00",
-    "fecha_conclusion": "2026-11-29T16:11:07+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FINCA REGISTRAL Nº 48.058. VIVIENDA SITA EN CALLE ALCUDIA DE CRESPINS, Nº 16-2º-4ª , 46019 VALENCIA",
-    "direccion": "CL ALCUDIA DE CRESPINS 16 Es:1, 2º, Pta: 4ª",
-    "provincia": "Valencia/València",
-    "valor_subasta": 48902.21,
-    "puja_minima": null,
-    "deposito": 2445.11,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266103&ver=1",
-    "slug": "sub-ja-2026-266103-finca-registral-no-48058-vivienda-sita-en-calle-alcudia-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266103-finca-registral-no-48058-vivienda-sita-en-calle-alcudia-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-267934",
     "organismo": "Sección Civil TI Almería. Plz.n 7 - ALMERIA",
     "estado": "Celebrándose",
@@ -6970,23 +6953,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268460-identificacion-de-la-finca-finca-registral-37763?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268503",
-    "organismo": "Sección Civil TI Torremolinos. Plz. n 2 - TORREMOLINOS",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-19T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-09T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: Vivienda sita en calle Enrique Granadas Nº 12 de Campillos Lote 2: Apartamento sito edficiio Congreso VI en avenida de los manantiales Nº 24 7º-33 de Torremolinos",
-    "direccion": "CALLE ENRIQUE GRANADOS Nº 12",
-    "provincia": "Málaga",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268503&ver=1",
-    "slug": "sub-ja-2026-268503-subasta-con-varios-lotes-lote-1-vivienda-sita-en-calle",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268503-subasta-con-varios-lotes-lote-1-vivienda-sita-en-calle?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-268505",
     "organismo": "Sección Civil TI Zaragoza. Plz.n 3 - ZARAGOZA",
     "estado": "Celebrándose",
@@ -9588,23 +9554,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266769-finca-registral-no-310115-reg-prop-de-torrevieja-no-3?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-266818",
-    "organismo": "Sección Civil e Instruc TI Vilanova i la Geltrú. Plz.n 7 - VILANOVA I LA GELTRU",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Solar",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: Parcel.la 21 Ronda d’Amèrica 21, cuarenta 42. Parcel.la assenyalada amb el número 21, de forma trapezoidal i superfície de 728,16 m2. Lote 2: Casa habitación sita en Albatana, hoy C/Hellín 52, se compone de planta baja, cámaras y corral descubierto.",
-    "direccion": "Ronda d'Amèrica 21",
-    "provincia": "Barcelona",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266818&ver=1",
-    "slug": "sub-ja-2026-266818-subasta-con-varios-lotes-lote-1-parcella-21-ronda",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266818-subasta-con-varios-lotes-lote-1-parcella-21-ronda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-266884",
     "organismo": "Sección Civil e Instrucción TI Béjar. Plz.n 1 - BEJAR",
     "estado": "Celebrándose",
@@ -9909,23 +9858,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267668&ver=1",
     "slug": "sub-ja-2026-267668-piso-segundo-interior-numero-tres-en-la-tercera-planta",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267668-piso-segundo-interior-numero-tres-en-la-tercera-planta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-267731",
-    "organismo": "Sección Civil TI Logroño. Plz.n 6 - LOGROÑO",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Finca nº 12.268.",
-    "direccion": "c/ Emilio Francés nº 9, 4º A, izquierda",
-    "provincia": "La Rioja",
-    "valor_subasta": 136072,
-    "puja_minima": null,
-    "deposito": 27214.4,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267731&ver=1",
-    "slug": "sub-ja-2026-267731-finca-no-12268",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267731-finca-no-12268?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-267793",
@@ -11883,23 +11815,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-nn-2026-1646104-ver-detalle-en-contenido-subasta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-NN-2026-1656075",
-    "organismo": "Notaría de Francisca Aloy Martorell - Barcelona",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Solar",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: Ver detalle en contenido subasta Lote 2: Ver detalle en contenido subasta Lote 3: Ver detalle en contenido subasta Lote 4: Ver detalle en contenido subasta Lote 5: Ver detalle en contenido subasta Lote 6: Ver detalle en contenido subasta Lote 7: Ver detalle en contenido subasta Lote 8: Ver detalle en contenido subasta Lote 9: Ver detalle en contenido subasta Lote 10: Ver detalle en contenido subasta Lote 11: Ver detalle en contenido subasta Lote 12: Ver detalle en contenido subasta Lote 13: Ver detalle en contenido subasta",
-    "direccion": "calle coll formic 30",
-    "provincia": "Barcelona",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-NN-2026-1656075&ver=1",
-    "slug": "sub-nn-2026-1656075-subasta-con-varios-lotes-lote-1-ver-detalle-en-contenido",
-    "url": "https://subastas.devetty.es/subasta/sub-nn-2026-1656075-subasta-con-varios-lotes-lote-1-ver-detalle-en-contenido?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-RC-2026-0025V20260089",
     "organismo": "Gestion Tributaria Provincial Albacete - ALBACETE (Diputación de Albacete)",
     "estado": "Celebrándose",
@@ -12971,23 +12886,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2025-248744-subasta-con-varios-lotes-lote-1-descripcion-vivienda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2025-254881",
-    "organismo": "Sección Civil e Instrucción TI La Roda. Plz.n 1 - RODA (LA)",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-11-30T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: FINCA REGISTRAL 3611 Lote 2: FINCA REGISTRAL 3548",
-    "direccion": "ESTUDIO, 35",
-    "provincia": "Albacete",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2025-254881&ver=1",
-    "slug": "sub-ja-2025-254881-subasta-con-varios-lotes-lote-1-finca-registral-3611-lote",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2025-254881-subasta-con-varios-lotes-lote-1-finca-registral-3611-lote?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-251222",
     "organismo": "Sección Civil e Instrucción TI Blanes. Plz.n 3 - BLANES",
     "estado": "Celebrándose",
@@ -13037,23 +12935,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-257246&ver=1",
     "slug": "sub-ja-2026-257246-nave-industrial-adosada-construida-sobre-la-parcela-numero",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-257246-nave-industrial-adosada-construida-sobre-la-parcela-numero?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-258471",
-    "organismo": "Sec. Civil e Inst. TI Roquetas de Mar. Plz.n 6 - ROQUETAS DE MAR",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-11-30T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "“DESCRIPCION: URBANA: NUMERO DOS: VIVIENDA tipo A, en planta primera de un edificio sito en la Avenida de Las Marinas, por donde tiene su entrada, en término de Roquetas de Mar. Con una superficie construida de cuarenta y siete metros y treinta decímetros cuadrados y total construida incluida la parte proporcional en zonas comunes de cincuenta y cinco metros y ochenta y tres decímetros cuadrados. LINDA al Norte con Avenida de las Marinas; al Sur con rellano de acceso y cuerpo de escaleras; Este con cuerpo de escaleras y vivienda tipo D de esta planta; y al Oeste con rellano de acceso y vivienda tipo B de esta planta.”",
-    "direccion": "Avda. Las Marinas, num. 137, 1º-A",
-    "provincia": "Almería",
-    "valor_subasta": 33041,
-    "puja_minima": null,
-    "deposito": 1652.05,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-258471&ver=1",
-    "slug": "sub-ja-2026-258471-descripcion-urbana-numero-dos-vivienda-tipo-a-en-planta",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-258471-descripcion-urbana-numero-dos-vivienda-tipo-a-en-planta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-259014",
@@ -14161,23 +14042,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267039-finca-registral-no-77579-del-registro-de-la-propiedad-no-55?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-267099",
-    "organismo": "Sec. Civil e Inst. TI Vilafranca Penedès. Plz.n 2 - VILAFRANCA DEL PENEDES",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-11-30T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Vivienda piso tercero, puerta número uno sita en esta villa, Plaza de Félix Mestre Nuto, números cinco, siete, nueve y once, con entrada por el portal número once.",
-    "direccion": "Vivienda piso tercero, puerta úmero uno sita en esta villa, Plaza de Félix Mestre Nuto, números cinco, siete, nueve y once, con entrada por el portal número once.",
-    "provincia": "Barcelona",
-    "valor_subasta": 78057.06,
-    "puja_minima": null,
-    "deposito": 3902.85,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267099&ver=1",
-    "slug": "sub-ja-2026-267099-vivienda-piso-tercero-puerta-numero-uno-sita-en-esta-villa",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267099-vivienda-piso-tercero-puerta-numero-uno-sita-en-esta-villa?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-267132",
     "organismo": "Servicio de Gestión Subastas de Murcia - MURCIA",
     "estado": "Celebrándose",
@@ -14533,23 +14397,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267606&ver=1",
     "slug": "sub-ja-2026-267606-urbana-dos-vivienda-unifamiliar-adosada-con-fachada",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267606-urbana-dos-vivienda-unifamiliar-adosada-con-fachada?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-267620",
-    "organismo": "Sección Civil e Instruc TI Segovia. Plz.n 2 - SEGOVIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-11-30T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "VIVIENDA PISO SEGUNDO EN SAN RAFAEL",
-    "direccion": "CARLOS MENDOZA S/N",
-    "provincia": "Segovia",
-    "valor_subasta": 105010.97,
-    "puja_minima": null,
-    "deposito": 5250.54,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267620&ver=1",
-    "slug": "sub-ja-2026-267620-vivienda-piso-segundo-en-san-rafael",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267620-vivienda-piso-segundo-en-san-rafael?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-267632",
@@ -15742,23 +15589,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268382-finca-registral-no-6678-de-rojales-inscrita-en-el-registro?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268384",
-    "organismo": "Sección Civil TI Orihuela. Plz.n 2 - ORIHUELA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-11-30T18:00:00+01:00",
-    "tipo_bien_label": "Finca rústica",
-    "descripcion_corta": "RUSTICA.- Tierra campo secano en blanco, parte laborable y parte destinada a vertientes, pastos situada en el término de Bigastro, parte de la Hacienda Lo Fondista, con una superficie de cinco mil metros cuadrados. Linda Este y Oeste, con parcelas segregadas, al Norte con Lomas propiedad del Ayuntamiento de Bigastro y al Sur, con resto de finca matriz propiedad de \"Mediterráneo Horizonte, Sociedad Limitada\"",
-    "direccion": "POLIGONO 2, PARCELA 128, CAÑADA ANDREA",
-    "provincia": "Alicante/Alacant",
-    "valor_subasta": 23718,
-    "puja_minima": null,
-    "deposito": 1185.9,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268384&ver=1",
-    "slug": "sub-ja-2026-268384-rustica-tierra-campo-secano-en-blanco-parte-laborable-y",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268384-rustica-tierra-campo-secano-en-blanco-parte-laborable-y?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-268411",
     "organismo": "Servicio de Gestión Subastas de València - VALENCIA",
     "estado": "Celebrándose",
@@ -15774,23 +15604,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268411&ver=1",
     "slug": "sub-ja-2026-268411-urbana-diecisiete-vivienda-en-tercera-planta-alta-puerta",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268411-urbana-diecisiete-vivienda-en-tercera-planta-alta-puerta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-268416",
-    "organismo": "Sección Civil TI Huelva. Plz.n 5 - HUELVA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-11-30T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "LA QUE CONSTA EN LA CERTIFICACIÓN DE CARGAS, PUBLICADA EN EL BOE.",
-    "direccion": "CALLE MIGUEL DE CERVANTES 30",
-    "provincia": "Huelva",
-    "valor_subasta": 133868.68,
-    "puja_minima": null,
-    "deposito": 6693.43,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268416&ver=1",
-    "slug": "sub-ja-2026-268416-la-que-consta-en-la-certificacion-de-cargas-publicada-en-el",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268416-la-que-consta-en-la-certificacion-de-cargas-publicada-en-el?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-268419",
@@ -16505,23 +16318,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-263766&ver=1",
     "slug": "sub-ja-2026-263766-urbana-vivienda-denominada-bajo-c-en-planta-baja-de-casa",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-263766-urbana-vivienda-denominada-bajo-c-en-planta-baja-de-casa?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-264805",
-    "organismo": "Sección Familia TI Barakaldo. Plz.n 2 - BARAKALDO",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-13T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-03T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "VIVIENDA DERECHA-DERECHA DE LA PLANTA TERCERA EN CALLE ISAAC ALBENIZ NÚMERO UNO DE SESTAO",
-    "direccion": "ISAAC ALBENIZ 1, 3º DCHA",
-    "provincia": "Bizkaia",
-    "valor_subasta": 259000,
-    "puja_minima": null,
-    "deposito": 51800,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-264805&ver=1",
-    "slug": "sub-ja-2026-264805-vivienda-derecha-derecha-de-la-planta-tercera-en-calle-isaac",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-264805-vivienda-derecha-derecha-de-la-planta-tercera-en-calle-isaac?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-265302",
