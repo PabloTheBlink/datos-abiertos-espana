@@ -1,5 +1,22 @@
 [
   {
+    "id": "SUB-NN-2026-1656075",
+    "organismo": "Notaría de Francisca Aloy Martorell - Barcelona",
+    "estado": "Celebrándose",
+    "fecha_inicio": "2026-11-17T18:00:00+01:00",
+    "fecha_conclusion": "2026-12-12T15:32:14+01:00",
+    "tipo_bien_label": "Solar",
+    "descripcion_corta": "Subasta con varios lotes. Lote 1: Ver detalle en contenido subasta Lote 2: Ver detalle en contenido subasta Lote 3: Ver detalle en contenido subasta Lote 4: Ver detalle en contenido subasta Lote 5: Ver detalle en contenido subasta Lote 6: Ver detalle en contenido subasta Lote 7: Ver detalle en contenido subasta Lote 8: Ver detalle en contenido subasta Lote 9: Ver detalle en contenido subasta Lote 10: Ver detalle en contenido subasta Lote 11: Ver detalle en contenido subasta Lote 12: Ver detalle en contenido subasta Lote 13: Ver detalle en contenido subasta",
+    "direccion": "calle coll formic 30",
+    "provincia": "Barcelona",
+    "valor_subasta": null,
+    "puja_minima": null,
+    "deposito": null,
+    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-NN-2026-1656075&ver=1",
+    "slug": "sub-nn-2026-1656075-subasta-con-varios-lotes-lote-1-ver-detalle-en-contenido",
+    "url": "https://subastas.devetty.es/subasta/sub-nn-2026-1656075-subasta-con-varios-lotes-lote-1-ver-detalle-en-contenido?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
+  },
+  {
     "id": "SUB-AT-2026-25R4586001166",
     "organismo": "U.R. SUBASTAS CASTILLA-MANCHA - TOLEDO (AEAT)",
     "estado": "Celebrándose",
@@ -4520,23 +4537,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-248142&ver=1",
     "slug": "sub-ja-2026-248142-subasta-con-varios-lotes-lote-1-local-comercial-en-planta",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-248142-subasta-con-varios-lotes-lote-1-local-comercial-en-planta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-264989",
-    "organismo": "Sec. Civil e Inst. TI Roquetas de Mar. Plz.n 3 - ROQUETAS DE MAR",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-09-08T18:00:00+02:00",
-    "fecha_conclusion": "2026-12-03T18:06:49+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "LA QUE CONSTA EN EL EDICTO",
-    "direccion": "AVENIDA DEL REINO DE ESPAÑA, Nº27",
-    "provincia": "Almería",
-    "valor_subasta": 197733.32,
-    "puja_minima": null,
-    "deposito": 9886.66,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-264989&ver=1",
-    "slug": "sub-ja-2026-264989-la-que-consta-en-el-edicto",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-264989-la-que-consta-en-el-edicto?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-269367",
@@ -9163,23 +9163,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269070-urbana-numero-treinta-y-seis-vivienda-piso-segundo-puerta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-269071",
-    "organismo": "Sección Civil TI Torremolinos. Plz. n 4 - TORREMOLINOS",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-24T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-14T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FINCA 45100 del R.P. 2 de Benalmádena. Sita en Avda. Antonio Machado, nº 31. Blq. 1, Portal 1, 2º C. Arroyo de la Miel. Benalmádena (Málaga)",
-    "direccion": "Avda. Antonio Machado, nº 31. Blq. 1, Portal 1, 2º C. Arroyo de la Miel.",
-    "provincia": "Málaga",
-    "valor_subasta": 176383.44,
-    "puja_minima": null,
-    "deposito": 8819.17,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269071&ver=1",
-    "slug": "sub-ja-2026-269071-finca-45100-del-rp-2-de-benalmadena-sita-en-avda-antonio",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269071-finca-45100-del-rp-2-de-benalmadena-sita-en-avda-antonio?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-269072",
     "organismo": "Sección Civil TI Málaga. Plz.n 17 - MALAGA",
     "estado": "Celebrándose",
@@ -12512,23 +12495,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r2886001568-100pleno-dominio-vivienda-cl-toledo-7-13500?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-AT-2026-26R2886001569",
-    "organismo": "U.R. SUBASTAS MADRID - MADRID (AEAT)",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Nave industrial",
-    "descripcion_corta": "100% PLENO DOMINIO. NAVE INDUSTRIAL. CL ARQUIMEDES 42 Es:1 Pl:00 Pt:12 28946 FUENLABRADA MADRID",
-    "direccion": "CL ARQUIMEDES 42 1 00 12",
-    "provincia": "Madrid",
-    "valor_subasta": 202377,
-    "puja_minima": 20237.7,
-    "deposito": 10118.85,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-AT-2026-26R2886001569&ver=1",
-    "slug": "sub-at-2026-26r2886001569-100-pleno-dominio-nave-industrial-cl-arquimedes-42-es1",
-    "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r2886001569-100-pleno-dominio-nave-industrial-cl-arquimedes-42-es1?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-AT-2026-26R2886001573",
     "organismo": "U.R. SUBASTAS MADRID - MADRID (AEAT)",
     "estado": "Celebrándose",
@@ -14125,23 +14091,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267204&ver=1",
     "slug": "sub-ja-2026-267204-urbana-cuarenta-y-siete-vivienda-puerta-tercera-de-la",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267204-urbana-cuarenta-y-siete-vivienda-puerta-tercera-de-la?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-267220",
-    "organismo": "Sección Civil TI Ourense. Plz.n 2 - OURENSE",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Finca rústica",
-    "descripcion_corta": "Parcela A, a los nombramientos de PORTELA, PORTELIÑA BARBILLON, conocidas hoy también por Primer Sector del Polígono Industrial de San Ciprián de Viñas, proximidades del pueblo de la Castellana, municipio de San Ciprián De Viñas. DOS FINCAS FINCA Nº 4927 Y FINCA Nº 8408",
-    "direccion": "PORTELA PORTELINA",
-    "provincia": "Ourense",
-    "valor_subasta": 250000,
-    "puja_minima": null,
-    "deposito": 12500,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267220&ver=1",
-    "slug": "sub-ja-2026-267220-parcela-a-a-los-nombramientos-de-portela-portelina",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267220-parcela-a-a-los-nombramientos-de-portela-portelina?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-267225",
@@ -15776,23 +15725,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268835-urbana-departamento-numero-catorce-planta-primera?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268840",
-    "organismo": "Sección Civil TI Málaga. Plz.n 8 - MALAGA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FINCA URBANA Nº VEINTITRES. Vivienda tipo H en planta cuarta, del edificio numero cincuenta y cinco, del bloque once, sito en la BARRIADA DE NUEVO SAN ANDRÉS.",
-    "direccion": "CALLE CALERITO 9, ESC 1, PLANTA 4, PTA H",
-    "provincia": "Málaga",
-    "valor_subasta": 180900,
-    "puja_minima": null,
-    "deposito": 9045,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268840&ver=1",
-    "slug": "sub-ja-2026-268840-finca-urbana-no-veintitres-vivienda-tipo-h-en-planta",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268840-finca-urbana-no-veintitres-vivienda-tipo-h-en-planta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-268856",
     "organismo": "Sección Civil TI Torremolinos. Plz. n 3 - TORREMOLINOS",
     "estado": "Celebrándose",
@@ -15842,23 +15774,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268882&ver=1",
     "slug": "sub-ja-2026-268882-inscrita-a-favor-de-los-conyuges-miguel-angel-aguilar",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268882-inscrita-a-favor-de-los-conyuges-miguel-angel-aguilar?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-268891",
-    "organismo": "Sec. Civil e Inst. TI Aranda de Duero. Plz.n 1 - ARANDA DE DUERO",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: FINCA URBANA VIVIENDA PISO CON ANEJOS SITA EN AVENIDA FERIAL 24, 5º PUERTA A, ARANDA DE DUERO Lote 2: FINCA URBANA GARAJE Nº 55354 SITO EN AVENIDA FERIAL 24, ARANDA DE DUERO Lote 3: FINCA 55333 GARAJE AVENIDA FERIAL 24, ARANDA DE DUERO",
-    "direccion": "AVDA FERIAL 24, PLANTA 5, PUERTA A",
-    "provincia": "Burgos",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268891&ver=1",
-    "slug": "sub-ja-2026-268891-subasta-con-varios-lotes-lote-1-finca-urbana-vivienda-piso",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268891-subasta-con-varios-lotes-lote-1-finca-urbana-vivienda-piso?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-268895",
