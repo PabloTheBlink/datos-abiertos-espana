@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datos Abiertos de España · Datasets limpios en CSV y JSON</title>
-  <meta name="description" content="Conjuntos de datos públicos oficiales de España (gasolineras, subastas BOE, subvenciones BDNS y empleo público), normalizados y actualizados a diario en CSV y JSON.">
-  <meta name="keywords" content="datos abiertos espana, open data spain, gasolineras csv, subastas boe json, subvenciones bdns dataset, oposiciones boe csv">
+  <meta name="description" content="Conjuntos de datos públicos oficiales de España (gasolineras, subastas BOE, subvenciones BDNS, empleo público y licitaciones PLACSP), normalizados y actualizados a diario en CSV y JSON.">
+  <meta name="keywords" content="datos abiertos espana, open data spain, gasolineras csv, subastas boe json, subvenciones bdns dataset, oposiciones boe csv, licitaciones placsp csv json">
   <meta name="theme-color" content="#0B0A08">
 
   <!-- Open Graph / Social -->
@@ -442,6 +442,12 @@
       background: rgba(198, 235, 82, 0.08);
     }
 
+    .chip-licitaciones {
+      color: var(--dv-accent);
+      border-color: rgba(118, 151, 255, 0.35);
+      background: rgba(118, 151, 255, 0.08);
+    }
+
     .dataset-count {
       font-family: var(--font-mono);
       font-size: 0.75rem;
@@ -784,7 +790,7 @@
 
       <div class="status-pulse">
         <span class="status-dot"></span>
-        <span>Actualización diaria · 2026-12-04</span>
+        <span>Actualización diaria · 2026-12-05</span>
       </div>
 
       <nav class="nav-links">
@@ -815,7 +821,7 @@
 
       <div class="hero-actions">
         <a href="#datasets" class="btn-primary">
-          <span>Explorar los 4 Datasets ↓</span>
+          <span>Explorar los 5 Datasets ↓</span>
         </a>
         <a href="https://github.com/PabloTheBlink/datos-abiertos-espana" target="_blank" rel="noopener" class="btn-secondary">
           <span>Ver Repositorio en GitHub ↗</span>
@@ -825,7 +831,7 @@
       <!-- KPI summary strip -->
       <div class="kpi-strip">
         <div class="kpi-cell">
-          <div class="kpi-num">14.973</div>
+          <div class="kpi-num">26.404</div>
           <div class="kpi-lbl">Registros Normalizados</div>
         </div>
         <div class="kpi-cell">
@@ -848,7 +854,7 @@
   <section class="section" id="datasets">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">● CATÁLOGO DE DATOS · 01 / 04</span>
+        <span class="section-tag">● CATÁLOGO DE DATOS · 01 / 05</span>
         <h2 class="section-title">Conjuntos de datos disponibles</h2>
       </div>
 
@@ -902,7 +908,7 @@
           <div class="dataset-card-top">
             <div class="dataset-badge-row">
               <span class="dataset-chip chip-subvenciones">💶 BDNS · Hacienda</span>
-              <span class="dataset-count">1.734 filas</span>
+              <span class="dataset-count">1.798 filas</span>
             </div>
             <h3 class="dataset-card-title">Subvenciones y ayudas</h3>
             <p class="dataset-card-desc">
@@ -924,7 +930,7 @@
           <div class="dataset-card-top">
             <div class="dataset-badge-row">
               <span class="dataset-chip chip-oposiciones">📋 BOE · Empleo Público</span>
-              <span class="dataset-count">633 filas</span>
+              <span class="dataset-count">646 filas</span>
             </div>
             <h3 class="dataset-card-title">Convocatorias de empleo público</h3>
             <p class="dataset-card-desc">
@@ -941,6 +947,28 @@
             <a href="https://oposiciones.devetty.es?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=datos-abiertos-espana" target="_blank" rel="noopener" class="btn-explore">Web Convocatorias de empleo público ↗</a>
           </div>
         </article>
+        <!-- Licitaciones públicas (PLACSP) -->
+        <article class="dataset-card">
+          <div class="dataset-card-top">
+            <div class="dataset-badge-row">
+              <span class="dataset-chip chip-licitaciones">📑 PLACSP · Contratación</span>
+              <span class="dataset-count">11.354 filas</span>
+            </div>
+            <h3 class="dataset-card-title">Licitaciones públicas (PLACSP)</h3>
+            <p class="dataset-card-desc">
+              Licitaciones públicas abiertas en la Plataforma de Contratación del Sector Público, con expediente, organismo, provincia, presupuesto sin IVA, códigos CPV y fecha límite de presentación.
+            </p>
+            <div class="dataset-meta">
+              <span>Fuente: Plataforma de Contratación del Sector Público (PLACSP)</span>
+              <span>Columnas: expediente_id, titulo, organo_contratacion, provincia, presupuesto_sin_iva, importe_total_con_iva...</span>
+            </div>
+          </div>
+          <div class="dataset-actions">
+            <a href="licitaciones/licitaciones.csv" download class="btn-download">Descargar CSV</a>
+            <a href="licitaciones/licitaciones.json" download class="btn-download">Descargar JSON</a>
+            <a href="https://licitacionesalerta.es?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=datos-abiertos-espana" target="_blank" rel="noopener" class="btn-explore">Web Licitaciones públicas (PLACSP) ↗</a>
+          </div>
+        </article>
       </div>
 
       <!-- Provincias indices -->
@@ -954,6 +982,7 @@
           <a href="subastas/index.html" class="btn-download">Provincias Subastas →</a>
           <a href="subvenciones/index.html" class="btn-download">Municipios Subvenciones →</a>
           <a href="oposiciones/index.html" class="btn-download">Departamentos Empleo →</a>
+          <a href="licitaciones/index.html" class="btn-download">Provincias Licitaciones →</a>
         </div>
       </div>
     </div>

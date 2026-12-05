@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/PabloTheBlink/datos-abiertos-espana/stargazers"><img src="https://img.shields.io/github/stars/PabloTheBlink/datos-abiertos-espana?style=for-the-badge&color=FFB340&logo=github" alt="GitHub Stars"></a>
   <img src="https://img.shields.io/badge/Actualizaci%C3%B3n-Diaria%20Autom%C3%A1tica-5EDFD1?style=for-the-badge&logo=githubactions&logoColor=white" alt="Actualización Diaria">
-  <img src="https://img.shields.io/badge/Datasets-4%20Fuentes%20Oficiales-7697FF?style=for-the-badge&logo=databricks&logoColor=white" alt="4 Fuentes Oficiales">
+  <img src="https://img.shields.io/badge/Datasets-5%20Fuentes%20Oficiales-7697FF?style=for-the-badge&logo=databricks&logoColor=white" alt="5 Fuentes Oficiales">
   <img src="https://img.shields.io/badge/Formatos-CSV%20%7C%20JSON-FFAA73?style=for-the-badge" alt="CSV y JSON">
   <img src="https://img.shields.io/badge/Reutilizaci%C3%B3n-Sector%20P%C3%BAblico-A4DD79?style=for-the-badge" alt="Sector Público Reutilizable">
   <img src="https://img.shields.io/badge/Acceso-100%25%20Libre%20(Sin%20API%20Key)-C6EB52?style=for-the-badge" alt="Sin API Key">
@@ -55,10 +55,11 @@ Todos los conjuntos de datos se encuentran en carpetas dedicadas dentro del repo
 |---|---:|---|---|---|---|
 | **⛽ Gasolineras de España**<br>Estaciones de servicio con dirección, ubicación y precios de carburantes comunicados a la fuente pública. Los precios pueden cambiar desde su última actualización. | **11.577** | **Diaria (L-D)** | [Ministerio para la Transición Ecológica](https://geoportalgasolineras.es/) | [CSV](./gasolineras/gasolineras.csv) · [JSON](./gasolineras/gasolineras.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/gasolineras/gasolineras.csv)) | [Gasolineras de España ↗](https://fuelspot.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
 | **🏛️ Subastas del BOE**<br>Anuncios de subastas públicas con información del bien, organismo, fechas y valores publicados. Los detalles y condiciones corresponden a la fuente oficial. | **1.029** | **Diaria (Días hábiles)** | [Portal de Subastas del BOE](https://subastas.boe.es/) | [CSV](./subastas/subastas.csv) · [JSON](./subastas/subastas.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/subastas/subastas.csv)) | [Subastas del BOE ↗](https://subastas.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
-| **💶 Subvenciones y ayudas**<br>Convocatorias de ayudas públicas con organismo convocante, importes, finalidad y plazos disponibles. La vigencia y las condiciones se consultan en la fuente oficial. | **1.734** | **Diaria (Días hábiles)** | [BDNS (Ministerio de Hacienda)](https://www.infosubvenciones.es/) | [CSV](./subvenciones/subvenciones.csv) · [JSON](./subvenciones/subvenciones.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/subvenciones/subvenciones.csv)) | [Subvenciones y ayudas ↗](https://subvenciones.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
-| **📋 Convocatorias de empleo público**<br>Convocatorias de empleo público publicadas en el BOE, con puestos, plazas, ámbito y plazos de presentación cuando están disponibles. La publicación oficial prevalece para consultar sus bases. | **633** | **Diaria (Días hábiles)** | [Boletín Oficial del Estado](https://www.boe.es/) | [CSV](./oposiciones/oposiciones.csv) · [JSON](./oposiciones/oposiciones.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/oposiciones/oposiciones.csv)) | [Convocatorias de empleo público ↗](https://oposiciones.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
+| **💶 Subvenciones y ayudas**<br>Convocatorias de ayudas públicas con organismo convocante, importes, finalidad y plazos disponibles. La vigencia y las condiciones se consultan en la fuente oficial. | **1.798** | **Diaria (Días hábiles)** | [BDNS (Ministerio de Hacienda)](https://www.infosubvenciones.es/) | [CSV](./subvenciones/subvenciones.csv) · [JSON](./subvenciones/subvenciones.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/subvenciones/subvenciones.csv)) | [Subvenciones y ayudas ↗](https://subvenciones.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
+| **📋 Convocatorias de empleo público**<br>Convocatorias de empleo público publicadas en el BOE, con puestos, plazas, ámbito y plazos de presentación cuando están disponibles. La publicación oficial prevalece para consultar sus bases. | **646** | **Diaria (Días hábiles)** | [Boletín Oficial del Estado](https://www.boe.es/) | [CSV](./oposiciones/oposiciones.csv) · [JSON](./oposiciones/oposiciones.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/oposiciones/oposiciones.csv)) | [Convocatorias de empleo público ↗](https://oposiciones.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
+| **📑 Licitaciones públicas (PLACSP)**<br>Licitaciones públicas abiertas en la Plataforma de Contratación del Sector Público, con expediente, organismo, provincia, presupuesto sin IVA, códigos CPV y fecha límite de presentación. | **11.354** | **Diaria (Días hábiles)** | [Plataforma de Contratación del Sector Público (PLACSP)](https://contrataciondelestado.es/) | [CSV](./licitaciones/licitaciones.csv) · [JSON](./licitaciones/licitaciones.json)<br>([Raw CSV](https://raw.githubusercontent.com/PabloTheBlink/datos-abiertos-espana/main/licitaciones/licitaciones.csv)) | [Licitaciones públicas (PLACSP) ↗](https://licitacionesalerta.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana) |
 
-*Última actualización sincronizada: 2026-12-04 (UTC) · Total de registros normalizados: 14.973.*
+*Última actualización sincronizada: 2026-12-05 (UTC) · Total de registros normalizados: 26.404.*
 
 ---
 
@@ -188,6 +189,18 @@ ORDER BY total_plazas DESC;
 - `url_html`: Enlace directo a la resolución oficial publicada en boe.es.
 - `slug` / `url`: Ficha completa en la web de Oposiciones.
 
+### 📑 Licitaciones Públicas PLACSP (`licitaciones.csv` / `licitaciones.json`)
+- `expediente_id`: Número de expediente oficial en la Plataforma de Contratación del Sector Público.
+- `titulo`: Objeto del contrato licitado.
+- `organo_contratacion`: Administración, ministerio, ayuntamiento o entidad adjudicadora.
+- `provincia`: Provincia o provincias de ejecución del contrato.
+- `presupuesto_sin_iva`: Presupuesto base de licitación sin IVA (en euros).
+- `importe_total_con_iva`: Importe total con IVA incluido (en euros).
+- `fecha_limite` / `hora_limite`: Fecha y hora límite oficial para presentar ofertas.
+- `cpvs`: Códigos CPV de clasificación del contrato.
+- `enlace_oficial`: Enlace directo al expediente en contrataciondelestado.es.
+- `slug` / `url`: Ficha de la licitación en LicitacionesAlerta.
+
 </details>
 
 ---
@@ -209,6 +222,7 @@ Este repositorio es **100% desatendido**:
   - Subastas: [Portal de Subastas del Boletín Oficial del Estado](https://subastas.boe.es/)
   - Subvenciones: [Base de Datos Nacional de Subvenciones (BDNS · Ministerio de Hacienda)](https://www.infosubvenciones.es/)
   - Empleo público: [Boletín Oficial del Estado (BOE)](https://www.boe.es/)
+  - Contratación pública: [Plataforma de Contratación del Sector Público (PLACSP · Ministerio de Hacienda)](https://contrataciondelestado.es/)
 - **Reutilización:** La reutilización de los datos se realiza conforme a la [Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público](https://www.boe.es/buscar/act.php?id=BOE-A-2007-19814) y las condiciones de cada fuente pública emisora, citando siempre la fuente de origen.
 - **Esta recopilación:** los CSV y JSON normalizados de este repositorio se publican bajo [CC BY 4.0](./LICENSE): puedes usarlos, también con fines comerciales, citando este repositorio y la fuente oficial de cada dataset.
 
