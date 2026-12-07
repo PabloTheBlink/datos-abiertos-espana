@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/PabloTheBlink/datos-abiertos-espana/stargazers"><img src="https://img.shields.io/github/stars/PabloTheBlink/datos-abiertos-espana?style=for-the-badge&color=FFB340&logo=github" alt="GitHub Stars"></a>
-  <img src="https://img.shields.io/badge/Actualizaci%C3%B3n-Diaria%20Autom%C3%A1tica-5EDFD1?style=for-the-badge&logo=githubactions&logoColor=white" alt="Actualización Diaria">
+  <a href="https://github.com/PabloTheBlink/datos-abiertos-espana/actions/workflows/validate.yml"><img src="https://github.com/PabloTheBlink/datos-abiertos-espana/actions/workflows/validate.yml/badge.svg" alt="Validación de Datasets"></a>
   <img src="https://img.shields.io/badge/Datasets-5%20Fuentes%20Oficiales-7697FF?style=for-the-badge&logo=databricks&logoColor=white" alt="5 Fuentes Oficiales">
   <img src="https://img.shields.io/badge/Formatos-CSV%20%7C%20JSON-FFAA73?style=for-the-badge" alt="CSV y JSON">
   <img src="https://img.shields.io/badge/Reutilizaci%C3%B3n-Sector%20P%C3%BAblico-A4DD79?style=for-the-badge" alt="Sector Público Reutilizable">
@@ -205,13 +205,19 @@ ORDER BY total_plazas DESC;
 
 ---
 
-## 🤖 ¿Cómo se actualiza este repositorio?
+## 🤖 ¿Cómo se actualiza y valida este repositorio?
 
-Este repositorio es **100% desatendido**:
-1. **Extracción y filtrado:** Un orquestador programado de scraping consulta diariamente las APIs y feeds oficiales de MITECO, BOE y BDNS.
-2. **Validación y tipado:** Se descartan registros corruptos, se sanean caracteres especiales y se normalizan campos numéricos y fechas.
-3. **Generación multi-formato:** Se construyen los archivos CSV (con codificación UTF-8 BOM para apertura directa en Excel sin problemas de tildes) y JSON estructurados.
-4. **Publicación automática:** Se actualizan las páginas provinciales de GitHub Pages y se hace commit y push directo a la rama `main`.
+1. **Extracción y normalización diaria:** Un servicio programado de ingesta consulta diariamente las fuentes oficiales públicas de MITECO, BOE (Subastas y Empleo Público), BDNS y PLACSP, limpia los registros y exporta las capturas normalizadas en **CSV (UTF-8 con BOM)** y **JSON** mediante commits diarios a `main`.
+2. **Validación pública y verificable en GitHub Actions:** En cada commit a `main` y una vez al día de forma programada, el workflow público [`.github/workflows/validate.yml`](./.github/workflows/validate.yml) ejecuta [`scripts/validate.py`](./scripts/validate.py) (solo librería estándar de Python, sin dependencias externas):
+   - Verifica la paridad exacta de columnas y número de filas entre CSV y JSON, la codificación UTF-8 BOM, la unicidad de claves primarias, rangos de coordenadas WGS84 y precios, y prefijos de URLs oficiales.
+   - Contrasta en vivo `gasolineras.json` contra la API REST oficial de MITECO (conteo de estaciones y muestreo de `station_id`) y comprueba una muestra de URLs oficiales en BOE, BDNS y PLACSP.
+   - Publica en el resumen de cada ejecución de GitHub Actions el conteo de filas y los hashes SHA-256 de cada archivo.
+
+Puedes reproducir la validación en local en una línea:
+
+```bash
+python3 scripts/validate.py --check-sources
+```
 
 ---
 
