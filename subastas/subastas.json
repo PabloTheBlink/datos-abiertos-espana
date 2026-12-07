@@ -476,23 +476,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2024-226025-10027?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-264629",
-    "organismo": "Unidad de Subastas Judiciales Región de Murcia - MURCIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-03T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-23T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Id. lote. 264629L01. Finca registral 15953. Piso en el Polígono Infante Don Juan Manuel de Murcia (vivienda habitual de los demandados)",
-    "direccion": "c/ Historiador Juan Torres Fontes, 16",
-    "provincia": "Murcia",
-    "valor_subasta": 100420.63,
-    "puja_minima": null,
-    "deposito": 5021.03,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-264629&ver=1",
-    "slug": "sub-ja-2026-264629-id-lote-264629l01-finca-registral-15953-piso-en-el",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-264629-id-lote-264629l01-finca-registral-15953-piso-en-el?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-264796",
     "organismo": "Sección Civil TI Telde. Plz. n 1 - TELDE",
     "estado": "Celebrándose",
@@ -2958,23 +2941,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-263509-finca-no-5100-sita-en-cl-alfonso-grosso-no-1-cp-41960?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-264454",
-    "organismo": "Sección Civil TI Zaragoza. Plz.n 14 - ZARAGOZA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Urbana número 270 de la Urbanización El Zorongo (Zaragoza), destinada a vivienda unifamiliar con piscina, edificada sobre parcela de 1.719 m², con semisótano, planta baja y planta primera. Registro de la Propiedad nº 8 de Zaragoza, finca registral 42.689.",
-    "direccion": "Calle Julio nº 270, urb. El Zorongo",
-    "provincia": "Zaragoza",
-    "valor_subasta": 1100000,
-    "puja_minima": null,
-    "deposito": 55000,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-264454&ver=1",
-    "slug": "sub-ja-2026-264454-urbana-numero-270-de-la-urbanizacion-el-zorongo-zaragoza",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-264454-urbana-numero-270-de-la-urbanizacion-el-zorongo-zaragoza?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-264579",
     "organismo": "Sección Civil e Instruc TI Soria. Plz.n 3 - SORIA",
     "estado": "Celebrándose",
@@ -3177,23 +3143,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266898&ver=1",
     "slug": "sub-ja-2026-266898-vivienda-sita-en-calle-almirante-cervera-no10-2oizquierda",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266898-vivienda-sita-en-calle-almirante-cervera-no10-2oizquierda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-266932",
-    "organismo": "Sección Civil TI Donostia/San Sebastián. Plz.n 8 - DONOSTIA-SAN SEBASTIAN",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "URBANA VIVIENDA SITA EN RENTERIA. Calle Martín Etxeberria número 2 , piso cuarto izquierda.Finca 1628 de Rentería, Tomo 90, Libro 40, Folio 66. Código registral único 20009000521076",
-    "direccion": "Calle Martin Etxeberria 2-4 izquierda",
-    "provincia": "Gipuzkoa",
-    "valor_subasta": 114771.6,
-    "puja_minima": null,
-    "deposito": 5738.58,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266932&ver=1",
-    "slug": "sub-ja-2026-266932-urbana-vivienda-sita-en-renteria-calle-martin-etxeberria",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266932-urbana-vivienda-sita-en-renteria-calle-martin-etxeberria?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-267064",
@@ -4027,23 +3976,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268869&ver=1",
     "slug": "sub-ja-2026-268869-finca-8869-inscrita-en-el-registro-de-la-propiedad-1-de-reus",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268869-finca-8869-inscrita-en-el-registro-de-la-propiedad-1-de-reus?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-268873",
-    "organismo": "Sección Civil TI Guadalajara. Plz.n 5 - GUADALAJARA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Nave industrial",
-    "descripcion_corta": "Nave número veintiuno del conjunto urbanístico de veinticuatro naves industriales adosadas en hilera, ubicado en la parcela «UNO» del Polígono «uno» de las Normas Subsidiarias de Quer. Consta de planta baja y entreplanta, con superficie total construida de 392,20 m². Tiene como anejos patio al fondo de 37 m² y plaza de aparcamiento nº 66.",
-    "direccion": "C/ Rubita nº 2, Nave 21",
-    "provincia": "Guadalajara",
-    "valor_subasta": 159873.59,
-    "puja_minima": null,
-    "deposito": 7993.67,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268873&ver=1",
-    "slug": "sub-ja-2026-268873-nave-numero-veintiuno-del-conjunto-urbanistico-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268873-nave-numero-veintiuno-del-conjunto-urbanistico-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-268878",
@@ -5321,23 +5253,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-nh-2026-1656078-ver-detalle-en-contenido-subasta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-NN-2026-1676075",
-    "organismo": "Notaría de Francisco Javier Castromil Dotras - Coruña, A",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Otros",
-    "descripcion_corta": "Ver detalle en contenido subasta",
-    "direccion": "AVENIDA DE LUGO, 94, MELIDE (A CORUÑA)",
-    "provincia": "A Coruña",
-    "valor_subasta": 2191227.9,
-    "puja_minima": 1533859.53,
-    "deposito": 109561.4,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-NN-2026-1676075&ver=1",
-    "slug": "sub-nn-2026-1676075-ver-detalle-en-contenido-subasta",
-    "url": "https://subastas.devetty.es/subasta/sub-nn-2026-1676075-ver-detalle-en-contenido-subasta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-RC-2026-100020012020",
     "organismo": "Organismo Autónomo de Recaudación y Gestión Tributaria de la Diputación de Cáceres - Cáceres (Diputación de Cáceres)",
     "estado": "Celebrándose",
@@ -6203,23 +6118,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269361&ver=1",
     "slug": "sub-ja-2026-269361-subasta-con-varios-lotes-lote-1-finca-registral-no-8042",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269361-subasta-con-varios-lotes-lote-1-finca-registral-no-8042?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2024-235540",
-    "organismo": "UNIDAD SUBASTAS JUDICIALES MURCIA - MURCIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-26T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-16T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Id. lote. 235540L1. Finca registral 11143-N. Vivienda unifamiliar con piscina en la Urbanización Parque de Las Palmeras, en Las Torres de Cotillas",
-    "direccion": "Avda. Cuarta, 34. Parque de las Palmeras.",
-    "provincia": "Murcia",
-    "valor_subasta": 212835.24,
-    "puja_minima": null,
-    "deposito": 10641.76,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2024-235540&ver=1",
-    "slug": "sub-ja-2024-235540-id-lote-235540l1-finca-registral-11143-n-vivienda",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2024-235540-id-lote-235540l1-finca-registral-11143-n-vivienda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2025-244708",
@@ -10285,23 +10183,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-jc-2026-268867-finca-registral-no-17123vivienda-o-piso-primero-tipo-c?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JC-2026-268916",
-    "organismo": "Sección Mercantil TI de Barcelona. Plz.n 3 - BARCELONA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-24T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-14T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "100’% de la Finca nº 15.579/B, inscrita en el Registro de la Propiedad de Gavà, tomo, 580, libro, 246, folio, 16 correspondiendo el 90 % al concurso 115/2017-C1 y el 10% del inmueble del concurso Núm. 341/2018-C1",
-    "direccion": "CL Autovia de Castelldefels, 160 Es:A Pl:02 Pt:0B",
-    "provincia": "Barcelona",
-    "valor_subasta": 339787.1,
-    "puja_minima": null,
-    "deposito": 16989.35,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JC-2026-268916&ver=1",
-    "slug": "sub-jc-2026-268916-100-de-la-finca-no-15579b-inscrita-en-el-registro-de-la",
-    "url": "https://subastas.devetty.es/subasta/sub-jc-2026-268916-100-de-la-finca-no-15579b-inscrita-en-el-registro-de-la?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JV-2026-268558",
     "organismo": "Sección Civil TI Oviedo. Plz.n 6 - OVIEDO",
     "estado": "Celebrándose",
@@ -11339,23 +11220,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267863-subasta-con-varios-lotes-lote-1-finca-registral-numero?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-267872",
-    "organismo": "Sección Civil TI Reus. Plz.n 8 - REUS",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-20T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-10T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FINCA INSCRITA Registro de la Propiedad de Cambrils finca registral número 29778, Tomo: 1274 Libro: 815 Folio: 215 Inscripción: 16.",
-    "direccion": "C/ GALICIA 5, Esc. 2, 2ºD",
-    "provincia": "Tarragona",
-    "valor_subasta": 291040.09,
-    "puja_minima": null,
-    "deposito": 14552,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267872&ver=1",
-    "slug": "sub-ja-2026-267872-finca-inscrita-registro-de-la-propiedad-de-cambrils-finca",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267872-finca-inscrita-registro-de-la-propiedad-de-cambrils-finca?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-267916",
     "organismo": "Sec. Civil e Inst. TI Sta Coloma Gramenet. Plz.n 3 - SANTA COLOMA GRAMENET",
     "estado": "Celebrándose",
@@ -12017,23 +11881,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266234&ver=1",
     "slug": "sub-ja-2026-266234-vivienda-o-piso-cuarto-c-en-la-cuarta-planta-superior-de",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266234-vivienda-o-piso-cuarto-c-en-la-cuarta-planta-superior-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-266348",
-    "organismo": "Sec. Civil e Inst. TI Vélez-Rubio. Plz.n 1 - VELEZ-RUBIO",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-19T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-09T18:00:00+01:00",
-    "tipo_bien_label": "Finca rústica",
-    "descripcion_corta": "-Finca Registral: 24.242 A 24253 del Registro de la Propiedad de Velez Rubio",
-    "direccion": "diputación del Campillo y sitio del Bancalejo,",
-    "provincia": "Almería",
-    "valor_subasta": 393120,
-    "puja_minima": null,
-    "deposito": 19656,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266348&ver=1",
-    "slug": "sub-ja-2026-266348-finca-registral-24242-a-24253-del-registro-de-la",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266348-finca-registral-24242-a-24253-del-registro-de-la?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-266681",
@@ -13260,23 +13107,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r2886001538-3333-pleno-dominio-local-comercial-dosbarrios-toledo?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-AT-2026-26R2886001540",
-    "organismo": "U.R. SUBASTAS MADRID - MADRID (AEAT)",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "100% PLENO DOMINIO VIVIENDA SITA EN SANTA TERESA 44 Es:1 Pl:01 Pt:DR 05480 CANDELEDA ÁVILA",
-    "direccion": "CL SANTA TERESA 44 01 01",
-    "provincia": "Ávila",
-    "valor_subasta": 31823.67,
-    "puja_minima": 3182.37,
-    "deposito": 1591.18,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-AT-2026-26R2886001540&ver=1",
-    "slug": "sub-at-2026-26r2886001540-100-pleno-dominio-vivienda-sita-en-santa-teresa-44-es1",
-    "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r2886001540-100-pleno-dominio-vivienda-sita-en-santa-teresa-44-es1?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-AT-2026-26R2886001566",
     "organismo": "U.R. SUBASTAS MADRID - MADRID (AEAT)",
     "estado": "Celebrándose",
@@ -13615,23 +13445,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-AT-2026-26R2886001609&ver=1",
     "slug": "sub-at-2026-26r2886001609-dcho-uso-aprovecham-por-turnos-semana-51-vivienda-sita-en",
     "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r2886001609-dcho-uso-aprovecham-por-turnos-semana-51-vivienda-sita-en?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-AT-2026-26R2886001610",
-    "organismo": "U.R. SUBASTAS MADRID - MADRID (AEAT)",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Local comercial",
-    "descripcion_corta": "100% PLENO DOMINIO DE LOCAL COMERCIAL SITO EN AV PORTUGAL DE 65 - MOSTOLES (MADRID)",
-    "direccion": "AV DE PORTUGAL 65 1 00 01",
-    "provincia": "Madrid",
-    "valor_subasta": 226800,
-    "puja_minima": 22680,
-    "deposito": 11340,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-AT-2026-26R2886001610&ver=1",
-    "slug": "sub-at-2026-26r2886001610-100-pleno-dominio-de-local-comercial-sito-en-av-portugal-de",
-    "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r2886001610-100-pleno-dominio-de-local-comercial-sito-en-av-portugal-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-AT-2026-26R2886001613",
@@ -14433,23 +14246,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-263313-vivienda-y-trastero-finca-registral-no-40719-del-registro?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-263366",
-    "organismo": "Sección Civil TI Madrid. Plz.n 31 - MADRID",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FR 2.753 RP 42 DE MADRID-C/ GREMIOS Nº 7 BAJO PUERTA 1 de MADRID",
-    "direccion": "C/ GREMIOS Nº 7 BAJO PUERTA 1",
-    "provincia": "Madrid",
-    "valor_subasta": 97920,
-    "puja_minima": 200,
-    "deposito": 4896,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-263366&ver=1",
-    "slug": "sub-ja-2026-263366-fr-2753-rp-42-de-madrid-c-gremios-no-7-bajo-puerta-1-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-263366-fr-2753-rp-42-de-madrid-c-gremios-no-7-bajo-puerta-1-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-263479",
     "organismo": "Sección Civil e Instrucción TI Blanes. Plz.n 6 - BLANES",
     "estado": "Celebrándose",
@@ -15077,23 +14873,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267668&ver=1",
     "slug": "sub-ja-2026-267668-piso-segundo-interior-numero-tres-en-la-tercera-planta",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267668-piso-segundo-interior-numero-tres-en-la-tercera-planta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-267793",
-    "organismo": "Servicio de Gestión Subastas de Murcia - MURCIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Id. lote. 267793L01. Finca registral 47930. Vivienda unifamiliar, con derecho exclusivo al uso de la parcela en que se ubica, en Altorreal - Molina de Segura (vivienda habitual del demandado)",
-    "direccion": "Avda. Río Segura, 80. Altorreal",
-    "provincia": "Murcia",
-    "valor_subasta": 242097.68,
-    "puja_minima": null,
-    "deposito": 12104.88,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267793&ver=1",
-    "slug": "sub-ja-2026-267793-id-lote-267793l01-finca-registral-47930-vivienda",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267793-id-lote-267793l01-finca-registral-47930-vivienda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-267795",
@@ -15861,23 +15640,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268536-descripcion-urbana-entidad-numero-dos-vivienda-adosada?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268550",
-    "organismo": "Sec. Civil e Inst. TI Sta Coloma Gramenet. Plz.n 3 - SANTA COLOMA GRAMENET",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "finca número 3302 de Santa Coloma de Gramanet (2), CRU: 08106000053397 REFERENCIA CATASTRAL 4591711DF3849B0006QB",
-    "direccion": "C/ Doctor Pages,58, 2º.1ª",
-    "provincia": "Barcelona",
-    "valor_subasta": 220700,
-    "puja_minima": null,
-    "deposito": 11035,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268550&ver=1",
-    "slug": "sub-ja-2026-268550-finca-numero-3302-de-santa-coloma-de-gramanet-2-cru",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268550-finca-numero-3302-de-santa-coloma-de-gramanet-2-cru?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-268563",
     "organismo": "Sec. Civil e Inst. TI Sanlúcar la Mayor. Plz.n 4 - SANLUCAR MAYOR",
     "estado": "Celebrándose",
@@ -16063,23 +15825,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268652&ver=1",
     "slug": "sub-ja-2026-268652-subasta-con-varios-lotes-lote-1-lote-1-urbana-edificio",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268652-subasta-con-varios-lotes-lote-1-lote-1-urbana-edificio?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-268663",
-    "organismo": "Sección Civil e Instrucción TI Olivenza. Plz.n 1 - OLIVENZA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-17T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-07T18:00:00+01:00",
-    "tipo_bien_label": "Local comercial",
-    "descripcion_corta": "LOCAL COMERCIAL SITO EN LA PLAZA DE LA CONSTITUCIÓN Nº7 DE ALMENDRAL, FINCA REGISTRAL 5.201 DEL REGISTRO DE LA PROPIEDAD DE OLIVENZA",
-    "direccion": "PLAZA CONSTITUCIÓN 7",
-    "provincia": "Badajoz",
-    "valor_subasta": 45120,
-    "puja_minima": null,
-    "deposito": 2256,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268663&ver=1",
-    "slug": "sub-ja-2026-268663-local-comercial-sito-en-la-plaza-de-la-constitucion-no7-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268663-local-comercial-sito-en-la-plaza-de-la-constitucion-no7-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-268673",
