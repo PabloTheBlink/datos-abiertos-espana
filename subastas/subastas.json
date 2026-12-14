@@ -51,23 +51,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268542-subasta-con-varios-lotes-lote-1-1o-fr-19292-codigo?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268205",
-    "organismo": "Servicio de Gestión Subastas de València - VALENCIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-03T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-13T17:16:31+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "URBANA: DIEZ.- VIVIENDA situada en la planta primera de un edificio sito en Montroy, con acceso por la Avenida Ausias March, número catorce. Es del tipo D1. Señalada su puerta con el número cuatro. Distribuida en vestíbulo, pasillo, salón-comedor, solana, cocina, tres dormitorios, dos baños y armario. Tiene una superficie total construida de noventa y cuatro metros con setenta y cinco decímetros cuadrados y útil según calificación provisional de ochenta y un metros con cuarenta y siete decímetros cuadrados.",
-    "direccion": "Avenida Ausias March, nº 14 - 4",
-    "provincia": "Valencia/València",
-    "valor_subasta": 192310,
-    "puja_minima": null,
-    "deposito": 9615.5,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268205&ver=1",
-    "slug": "sub-ja-2026-268205-urbana-diez-vivienda-situada-en-la-planta-primera-de-un",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268205-urbana-diez-vivienda-situada-en-la-planta-primera-de-un?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-267220",
     "organismo": "Sección Civil TI Ourense. Plz.n 2 - OURENSE",
     "estado": "Celebrándose",
