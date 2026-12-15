@@ -221,23 +221,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/942074-convocatoria-y-bases-par-la-concesion-de-subvenciones-a-clubes?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1143630,
-    "numero_convocatoria": "942069",
-    "descripcion": "Acuerdo de Pleno nº 204/26, de 30 de octubre de 2026, por el que se aprueba las bases convocatoria subv. para la contratación de empresas, equipos o profesionales para aprobación o modificación de instrumentos de planeamiento general o de desarrollo",
-    "fecha_recepcion": "2026-11-13",
-    "organismo": "DIPUTACIÓN PROVINCIAL DE VALLADOLID",
-    "nivel1": "LOCAL",
-    "nivel2": "DIPUTACIÓN PROV. DE VALLADOLID",
-    "importe": 250000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Otras actuaciones de carácter económico",
-    "fecha_inicio_solicitud": "2026-11-19",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942069",
-    "slug": "942069-acuerdo-de-pleno-no-20426-de-30-de-octubre-de-2026-por-el-que-se",
-    "url": "https://subvenciones.devetty.es/ayuda/942069-acuerdo-de-pleno-no-20426-de-30-de-octubre-de-2026-por-el-que-se?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1143626,
     "numero_convocatoria": "942065",
     "descripcion": "Resolución de la Alcaldía nº4775 de 6 de noviembre - Convocatoria de ayudas económicas a las asociaciones juveniles y entidades prestadoras de servicios a la juventud de Mislata para el desarrollo de programas y/o actividades durante el año 2026",
@@ -289,40 +272,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/942060-convocatoria-de-subvenciones-para-actuaciones-de-innovacion-digital?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1143619,
-    "numero_convocatoria": "942058",
-    "descripcion": "Convocatoria de subvenciones para proyectos culturales que usen tecnología inmersiva",
-    "fecha_recepcion": "2026-11-13",
-    "organismo": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "nivel1": "AUTONOMICA",
-    "nivel2": "CATALUÑA",
-    "importe": 2000000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-11-20",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942058",
-    "slug": "942058-convocatoria-de-subvenciones-para-proyectos-culturales-que-usen",
-    "url": "https://subvenciones.devetty.es/ayuda/942058-convocatoria-de-subvenciones-para-proyectos-culturales-que-usen?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1143618,
-    "numero_convocatoria": "942057",
-    "descripcion": "Convocatoria de subvenciones para proyectos de entidades que articulen el sector de la cultura digital",
-    "fecha_recepcion": "2026-11-13",
-    "organismo": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "nivel1": "AUTONOMICA",
-    "nivel2": "CATALUÑA",
-    "importe": 300000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-11-20",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942057",
-    "slug": "942057-convocatoria-de-subvenciones-para-proyectos-de-entidades-que-articulen",
-    "url": "https://subvenciones.devetty.es/ayuda/942057-convocatoria-de-subvenciones-para-proyectos-de-entidades-que-articulen?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1143616,
     "numero_convocatoria": "942055",
     "descripcion": "Convocatoria del XL Concurso Literario de Lasarte-Oria 2026",
@@ -338,23 +287,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942055",
     "slug": "942055-convocatoria-del-xl-concurso-literario-de-lasarte-oria-2026",
     "url": "https://subvenciones.devetty.es/ayuda/942055-convocatoria-del-xl-concurso-literario-de-lasarte-oria-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1143614,
-    "numero_convocatoria": "942053",
-    "descripcion": "Convocatoria de subvenciones para programas de incubación de proyectos en el ámbito de la creatividad digital",
-    "fecha_recepcion": "2026-11-13",
-    "organismo": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
-    "nivel1": "AUTONOMICA",
-    "nivel2": "CATALUÑA",
-    "importe": 600000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-11-20",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942053",
-    "slug": "942053-convocatoria-de-subvenciones-para-programas-de-incubacion-de-proyectos",
-    "url": "https://subvenciones.devetty.es/ayuda/942053-convocatoria-de-subvenciones-para-programas-de-incubacion-de-proyectos?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1143595,
@@ -595,23 +527,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/941955-resolucion-de-12-de-noviembre-de-2026-de-la-direccion-general-del?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1143513,
-    "numero_convocatoria": "941952",
-    "descripcion": "SUBVENCIONES CONCURRENCIA CULTURA 2026",
-    "fecha_recepcion": "2026-11-13",
-    "organismo": "AYUNTAMIENTO DE RIBADEO",
-    "nivel1": "LOCAL",
-    "nivel2": "RIBADEO",
-    "importe": 4000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941952",
-    "slug": "941952-subvenciones-concurrencia-cultura-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/941952-subvenciones-concurrencia-cultura-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1143504,
     "numero_convocatoria": "941943",
     "descripcion": "Acuerdo de la Junta de Gobierno Local de 12 de noviembre de 2026 por el que se convocan las subvenciones para la promoción de actividades llevadas a cabo por ANPAS de los centros educativos del Ayuntamiento de Ames en el ejercicio 2026",
@@ -797,23 +712,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941810",
     "slug": "941810-bases-reguladoras-y-convocatoria-para-la-concesion-de-subvenciones-en",
     "url": "https://subvenciones.devetty.es/ayuda/941810-bases-reguladoras-y-convocatoria-para-la-concesion-de-subvenciones-en?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1143368,
-    "numero_convocatoria": "941807",
-    "descripcion": "CONVOCATORIA 2026 BASES PREMIOS BACHILLERATO, FORMACIÓN PROFESIONAL Y ENSEÑANZAS PROFESIONALES DE MÚSICA CURSO 2025-26.",
-    "fecha_recepcion": "2026-11-12",
-    "organismo": "AYUNTAMIENTO DE CARAVACA DE LA CRUZ",
-    "nivel1": "LOCAL",
-    "nivel2": "CARAVACA DE LA CRUZ",
-    "importe": 6000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-11-16",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941807",
-    "slug": "941807-convocatoria-2026-bases-premios-bachillerato-formacion-profesional-y",
-    "url": "https://subvenciones.devetty.es/ayuda/941807-convocatoria-2026-bases-premios-bachillerato-formacion-profesional-y?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1143355,
@@ -2293,23 +2191,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941340",
     "slug": "941340-bases-que-tienen-que-regir-la-convocatoria-de-concesion-de-ayudas",
     "url": "https://subvenciones.devetty.es/ayuda/941340-bases-que-tienen-que-regir-la-convocatoria-de-concesion-de-ayudas?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1142895,
-    "numero_convocatoria": "941334",
-    "descripcion": "CONVOCATORIA DE LA CONCESION DE AYUDAS A LA TERCERA EDAD/PENSIONISTAS DE FUENGIROLA",
-    "fecha_recepcion": "2026-11-11",
-    "organismo": "AYUNTAMIENTO DE FUENGIROLA",
-    "nivel1": "LOCAL",
-    "nivel2": "FUENGIROLA",
-    "importe": 20000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Otras actuaciones de carácter económico",
-    "fecha_inicio_solicitud": "2026-01-01",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/941334",
-    "slug": "941334-convocatoria-de-la-concesion-de-ayudas-a-la-tercera-edadpensionistas",
-    "url": "https://subvenciones.devetty.es/ayuda/941334-convocatoria-de-la-concesion-de-ayudas-a-la-tercera-edadpensionistas?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1142884,
@@ -4284,23 +4165,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/940662-beca-de-iniciacion-a-la-investigacion-proyecto-modalitat-a-ajudes?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1142222,
-    "numero_convocatoria": "940661",
-    "descripcion": "Acuerdo del Consejo Ejecutivo en sesión de carácter ordinario de 2 de noviembre de 2026, relativo a la convocatoria del XXIV Premio Josep Vivó de glosa escrita",
-    "fecha_recepcion": "2026-11-09",
-    "organismo": "CONSELL INSULAR DE MENORCA",
-    "nivel1": "LOCAL",
-    "nivel2": "CONSEJO INSULAR DE MENORCA",
-    "importe": 3350,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940661",
-    "slug": "940661-acuerdo-del-consejo-ejecutivo-en-sesion-de-caracter-ordinario-de-2-de",
-    "url": "https://subvenciones.devetty.es/ayuda/940661-acuerdo-del-consejo-ejecutivo-en-sesion-de-caracter-ordinario-de-2-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1142221,
     "numero_convocatoria": "940660",
     "descripcion": "Convocatoria de los Premios del Desfile de Carnestoltes 2027.",
@@ -4503,23 +4367,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940593",
     "slug": "940593-xiii-edicion-premios-educacion",
     "url": "https://subvenciones.devetty.es/ayuda/940593-xiii-edicion-premios-educacion?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1142146,
-    "numero_convocatoria": "940585",
-    "descripcion": "BASES REGULADORAS PARA LA CONCESIÓN DE SUBVENCIONES COMO PREMIOS EN EL CONCURSO DE CARROZAS Y PASACALLES DE LAS FIESTAS NAVIDEÑAS. CABALGATA DE REYES ENERO 2027",
-    "fecha_recepcion": "2026-11-06",
-    "organismo": "AYUNTAMIENTO DE CIEMPOZUELOS",
-    "nivel1": "LOCAL",
-    "nivel2": "CIEMPOZUELOS",
-    "importe": 3500,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940585",
-    "slug": "940585-bases-reguladoras-para-la-concesion-de-subvenciones-como-premios-en-el",
-    "url": "https://subvenciones.devetty.es/ayuda/940585-bases-reguladoras-para-la-concesion-de-subvenciones-como-premios-en-el?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1142138,
@@ -4979,23 +4826,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940400",
     "slug": "940400-programa-de-subvenciones-a-las-agrupaciones-asociaciones-y",
     "url": "https://subvenciones.devetty.es/ayuda/940400-programa-de-subvenciones-a-las-agrupaciones-asociaciones-y?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1141960,
-    "numero_convocatoria": "940399",
-    "descripcion": "Becas excelencia académica \"Bonet\" 2025-26",
-    "fecha_recepcion": "2026-11-06",
-    "organismo": "AYUNTAMIENTO DE TORRES DE BERRELLÉN",
-    "nivel1": "LOCAL",
-    "nivel2": "TORRES DE BERRELLÉN",
-    "importe": 1950,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-11-07",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/940399",
-    "slug": "940399-becas-excelencia-academica-bonet-2025-26",
-    "url": "https://subvenciones.devetty.es/ayuda/940399-becas-excelencia-academica-bonet-2025-26?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1141958,
@@ -6509,23 +6339,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939835",
     "slug": "939835-resolucion-de-29102026-de-la-direccion-general-de-ordenacion",
     "url": "https://subvenciones.devetty.es/ayuda/939835-resolucion-de-29102026-de-la-direccion-general-de-ordenacion?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1141363,
-    "numero_convocatoria": "939802",
-    "descripcion": "CONVOCATORIA DE SUBVENCIONES DEL PROGRAMA “BONO CONSUMO L’ALFÀS DEL PI CAMPAÑA 2026",
-    "fecha_recepcion": "2026-11-04",
-    "organismo": "AYUNTAMIENTO DE ALFÀS DEL PI, L'",
-    "nivel1": "LOCAL",
-    "nivel2": "ALFÀS DEL PI, L'",
-    "importe": 315653,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": "2026-11-16",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/939802",
-    "slug": "939802-convocatoria-de-subvenciones-del-programa-bono-consumo-lalfas-del-pi",
-    "url": "https://subvenciones.devetty.es/ayuda/939802-convocatoria-de-subvenciones-del-programa-bono-consumo-lalfas-del-pi?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1141356,
@@ -10778,23 +10591,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/938190-subvenciones-a-las-comisiones-de-fiestas-populares-tradicionales?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1139741,
-    "numero_convocatoria": "938180",
-    "descripcion": "Convocatoria - convenio con la Cambra de Comerç, Indústria i Navegació de Tarragona, proyecto \"Els Bons de Calafell\" 2026",
-    "fecha_recepcion": "2026-10-27",
-    "organismo": "AYUNTAMIENTO DE CALAFELL",
-    "nivel1": "LOCAL",
-    "nivel2": "CALAFELL",
-    "importe": 100000,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": "2026-10-30",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/938180",
-    "slug": "938180-convocatoria-convenio-con-la-cambra-de-comerc-industria-i-navegacio",
-    "url": "https://subvenciones.devetty.es/ayuda/938180-convocatoria-convenio-con-la-cambra-de-comerc-industria-i-navegacio?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1139722,
     "numero_convocatoria": "938161",
     "descripcion": "BASES REGULADORAS DE LAS AYUDAS MUNICIPALES A FAMILIAS POR NACIMIENTO-ADOPCIÓN Y MANUTENCIÓN DE HIJOS DE 0 A 3 AÑOS. AYUDA FAMILIAR 2026",
@@ -11577,23 +11373,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/937843-convocatoria-de-ayudas-economicas-del-ayuntamiento-de-el-bonillo?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1139400,
-    "numero_convocatoria": "937839",
-    "descripcion": "AYUDAS A PROGRAMAS DE EDUCACIÓN AÑO 2026",
-    "fecha_recepcion": "2026-10-26",
-    "organismo": "AYUNTAMIENTO DE ORDIZIA",
-    "nivel1": "LOCAL",
-    "nivel2": "ORDIZIA",
-    "importe": 130000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937839",
-    "slug": "937839-ayudas-a-programas-de-educacion-ano-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/937839-ayudas-a-programas-de-educacion-ano-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1139397,
     "numero_convocatoria": "937836",
     "descripcion": "CONVOCATORIA DE AYUDAS PARA LA PROMOCIÓN DE ACTIVIDADES DEPORTIVAS DE ASOCIACIONES, CLUBES Y ENTIDADES DEPORTIVAS SIN ÁNIMO DE LUCRO DE ALFAJARÍN. AÑO 2026.",
@@ -11966,23 +11745,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937691",
     "slug": "937691-convocatoria-para-la-realizacion-del-certificado-de-profesionalidad",
     "url": "https://subvenciones.devetty.es/ayuda/937691-convocatoria-para-la-realizacion-del-certificado-de-profesionalidad?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1139241,
-    "numero_convocatoria": "937680",
-    "descripcion": "Concurso de Postales de Navidad 2026",
-    "fecha_recepcion": "2026-10-24",
-    "organismo": "AYUNTAMIENTO DE CARBALLIÑO, O",
-    "nivel1": "LOCAL",
-    "nivel2": "CARBALLIÑO, O",
-    "importe": 320,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/937680",
-    "slug": "937680-concurso-de-postales-de-navidad-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/937680-concurso-de-postales-de-navidad-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1139229,
@@ -14926,23 +14688,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/936552-convocatoria-de-subvenciones-para-la-promocion-de-actividades?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1138104,
-    "numero_convocatoria": "936543",
-    "descripcion": "CONVOCATORIA SUBVENCIONES DESTINADAS A ASOCIACIONES SECTORIALES AGRARIAS 2026",
-    "fecha_recepcion": "2026-10-20",
-    "organismo": "DIPUTACIÓN PROVINCIAL DE SORIA",
-    "nivel1": "LOCAL",
-    "nivel2": "DIPUTACIÓN PROV. DE SORIA",
-    "importe": 20000,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Agricultura, Pesca y Alimentación",
-    "fecha_inicio_solicitud": "2026-10-17",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936543",
-    "slug": "936543-convocatoria-subvenciones-destinadas-a-asociaciones-sectoriales",
-    "url": "https://subvenciones.devetty.es/ayuda/936543-convocatoria-subvenciones-destinadas-a-asociaciones-sectoriales?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1138096,
     "numero_convocatoria": "936535",
     "descripcion": "Acuerdo de la Junta de Gobierno Local de 30 de septiembre de 2026 del Ayuntamiento de Chinchilla de Montearagón por la que se convoca la subvención de apoyo a la educación para el curso 2026/2027",
@@ -15383,23 +15128,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936349",
     "slug": "936349-convocatoria-de-subvenciones-a-entidades-educativas-de-mislata-para-el",
     "url": "https://subvenciones.devetty.es/ayuda/936349-convocatoria-de-subvenciones-a-entidades-educativas-de-mislata-para-el?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1137896,
-    "numero_convocatoria": "936335",
-    "descripcion": "Resolución número 6316 de fecha 29/09/2026, de la Presidencia de la Junta Municipal del Distrito por la que se convoca el Concurso de Escaparates y Belenes a celebrar con motivo de la Navidad de 2026 en el Distrito Los Remedios",
-    "fecha_recepcion": "2026-10-20",
-    "organismo": "AYUNTAMIENTO DE SEVILLA",
-    "nivel1": "LOCAL",
-    "nivel2": "SEVILLA",
-    "importe": 1400,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Otras actuaciones de carácter económico",
-    "fecha_inicio_solicitud": "2026-12-09",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/936335",
-    "slug": "936335-resolucion-numero-6316-de-fecha-29092026-de-la-presidencia-de-la",
-    "url": "https://subvenciones.devetty.es/ayuda/936335-resolucion-numero-6316-de-fecha-29092026-de-la-presidencia-de-la?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1137895,
@@ -16456,23 +16184,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/942337-resolucion-de-12-de-noviembre-de-2026-del-ayuntamiento-de-teguise-por?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1143889,
-    "numero_convocatoria": "942328",
-    "descripcion": "Bases de participación del concurso de escaparates de navidad de Sopela 2026",
-    "fecha_recepcion": "2026-11-16",
-    "organismo": "AYUNTAMIENTO DE SOPELA",
-    "nivel1": "LOCAL",
-    "nivel2": "SOPELA",
-    "importe": 1145,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": "2026-11-24",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942328",
-    "slug": "942328-bases-de-participacion-del-concurso-de-escaparates-de-navidad-de",
-    "url": "https://subvenciones.devetty.es/ayuda/942328-bases-de-participacion-del-concurso-de-escaparates-de-navidad-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1143888,
     "numero_convocatoria": "942327",
     "descripcion": "Acuerdo de Junta de Gobierno de 11 de noviembre de 2026, punto 4.1.1., de aprobación de la Convocatoria para la concesión del VII Premio de Emprendimiento Social, La Noria, de la Diputación de Málaga.",
@@ -16743,23 +16454,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942250",
     "slug": "942250-convocatoria-ayudas-destinadas-a-actuaciones-de-rehabilitacion-de",
     "url": "https://subvenciones.devetty.es/ayuda/942250-convocatoria-ayudas-destinadas-a-actuaciones-de-rehabilitacion-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1143809,
-    "numero_convocatoria": "942248",
-    "descripcion": "VII CONCURSO DE ESCAPARATES POR NAVIDAD, EN SAN LORENZO LO TIENES 2026",
-    "fecha_recepcion": "2026-11-16",
-    "organismo": "AYUNTAMIENTO DE SAN LORENZO DE EL ESCORIAL",
-    "nivel1": "LOCAL",
-    "nivel2": "SAN LORENZO DE EL ESCORIAL",
-    "importe": 598,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": "2026-11-24",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942248",
-    "slug": "942248-vii-concurso-de-escaparates-por-navidad-en-san-lorenzo-lo-tienes-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/942248-vii-concurso-de-escaparates-por-navidad-en-san-lorenzo-lo-tienes-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1143808,
@@ -17221,23 +16915,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/942712-bases-reguladoras-y-convocatoria-de-ayudas-y-premios-a-agrupaciones?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1144253,
-    "numero_convocatoria": "942692",
-    "descripcion": "XII Concurso de escaparates Navideños",
-    "fecha_recepcion": "2026-11-17",
-    "organismo": "AYUNTAMIENTO DE SANTOS DE MAIMONA, LOS",
-    "nivel1": "LOCAL",
-    "nivel2": "SANTOS DE MAIMONA, LOS",
-    "importe": 450,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942692",
-    "slug": "942692-xii-concurso-de-escaparates-navidenos",
-    "url": "https://subvenciones.devetty.es/ayuda/942692-xii-concurso-de-escaparates-navidenos?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1144238,
     "numero_convocatoria": "942677",
     "descripcion": "Concurso de escaparates, decoración de interiores y fachadas Navidad 2026",
@@ -17338,23 +17015,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942601",
     "slug": "942601-subvenciones-para-entidades-y-clubs-deportivos-locales",
     "url": "https://subvenciones.devetty.es/ayuda/942601-subvenciones-para-entidades-y-clubs-deportivos-locales?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1144147,
-    "numero_convocatoria": "942586",
-    "descripcion": "BASES Y CONVOCATORIA DE AYUDAS PARA ADQUISICIÓN DE LIBROS DE TEXTO/ LICENCIAS DIGITALES Y MATERIAL ESCOLAR CURSO ESCOLAR 2026/2027.",
-    "fecha_recepcion": "2026-11-17",
-    "organismo": "AYUNTAMIENTO DE NOJA",
-    "nivel1": "LOCAL",
-    "nivel2": "NOJA",
-    "importe": 6400,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-11-23",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942586",
-    "slug": "942586-bases-y-convocatoria-de-ayudas-para-adquisicion-de-libros-de-texto",
-    "url": "https://subvenciones.devetty.es/ayuda/942586-bases-y-convocatoria-de-ayudas-para-adquisicion-de-libros-de-texto?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1144145,
@@ -18581,23 +18241,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/942853-convocatoria-de-subvenciones-a-entidades-locales-de-la-provincia-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1144403,
-    "numero_convocatoria": "942842",
-    "descripcion": "CONVOCATORIA DE SELECCIÓN DE CORTOMETRAJES DEL 12º FESTIVAL DE CINE DE PATERNA ANTONIO FERRANDIS 2027",
-    "fecha_recepcion": "2026-11-18",
-    "organismo": "AYUNTAMIENTO DE PATERNA",
-    "nivel1": "LOCAL",
-    "nivel2": "PATERNA",
-    "importe": 3000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942842",
-    "slug": "942842-convocatoria-de-seleccion-de-cortometrajes-del-12o-festival-de-cine-de",
-    "url": "https://subvenciones.devetty.es/ayuda/942842-convocatoria-de-seleccion-de-cortometrajes-del-12o-festival-de-cine-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1144396,
     "numero_convocatoria": "942835",
     "descripcion": "SUBVENCIONES DE LA DELEGACION DE DEPORTES DEL EXCMO AYUNTAMIENTO DE MAIRENA DEL ALCOR A DEPORTISTAS INDIVIDUALES Y CLUBES DEPORTIVOS PARA EL AÑO 2026",
@@ -19618,23 +19261,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/943762-extracto-subvenciones-para-proyectos-con-perspectiva-de-genero-cuyo?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1145315,
-    "numero_convocatoria": "943754",
-    "descripcion": "“BECAS CÁTEDRA UPV-VaSiC” para la realización de prácticas académicas externas. Convocatoria curso 2026-2027",
-    "fecha_recepcion": "2026-11-20",
-    "organismo": "UNIVERSITAT POLITÈCNICA DE VALÈNCIA",
-    "nivel1": "OTROS",
-    "nivel2": "UNIVERSITAT POLITÈCNICA DE VALÈNCIA",
-    "importe": 21101.96,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-11-30",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943754",
-    "slug": "943754-becas-catedra-upv-vasic-para-la-realizacion-de-practicas-academicas",
-    "url": "https://subvenciones.devetty.es/ayuda/943754-becas-catedra-upv-vasic-para-la-realizacion-de-practicas-academicas?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1145303,
     "numero_convocatoria": "943742",
     "descripcion": "CONVOCATÒRIA AJUTS TRANSPORT A CENTRE DE DIA, HOSPITAL DE DIA PER A GENT GRAN",
@@ -20041,23 +19667,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943612",
     "slug": "943612-concurso-de-decoracion-de-vivendas-y-negocios-por-navidad-2026-2027",
     "url": "https://subvenciones.devetty.es/ayuda/943612-concurso-de-decoracion-de-vivendas-y-negocios-por-navidad-2026-2027?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1145166,
-    "numero_convocatoria": "943605",
-    "descripcion": "Resolución 19/11/2026, de la D.G. de Ciencia e Investigación, por la que se convocan, de manera anticipada para el ejercicio 2027, subv. para implantación y desarrollo de líneas de investigación vinculadas al personal investigador distinguido de la C.V.",
-    "fecha_recepcion": "2026-11-20",
-    "organismo": "SECRETARÍA AUTONÓMICA DE UNIVERSIDADES",
-    "nivel1": "AUTONOMICA",
-    "nivel2": "COMUNITAT VALENCIANA",
-    "importe": 1500750,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Investigación, desarrollo e innovación",
-    "fecha_inicio_solicitud": "2026-12-01",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/943605",
-    "slug": "943605-resolucion-19112026-de-la-dg-de-ciencia-e-investigacion-por-la",
-    "url": "https://subvenciones.devetty.es/ayuda/943605-resolucion-19112026-de-la-dg-de-ciencia-e-investigacion-por-la?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1145144,
@@ -20842,23 +20451,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/944025-convocatoria-de-las-ayudas-para-el-vaciado-de-fosas-septicas-u-otros?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1145583,
-    "numero_convocatoria": "944022",
-    "descripcion": "CONVOCATÒRIA SUBVENCIONS PARTICIPACIÓ COMPETICIONS OFICIALS FORA ESTAT ESPANYOL",
-    "fecha_recepcion": "2026-11-23",
-    "organismo": "CONSELL COMARCAL DE ALT PENEDÈS",
-    "nivel1": "LOCAL",
-    "nivel2": "CONSELL COMARCAL DE ALT PENEDÈS",
-    "importe": 5000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Otras Prestaciones económicas",
-    "fecha_inicio_solicitud": "2026-12-01",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944022",
-    "slug": "944022-convocatoria-subvencions-participacio-competicions-oficials-fora-estat",
-    "url": "https://subvenciones.devetty.es/ayuda/944022-convocatoria-subvencions-participacio-competicions-oficials-fora-estat?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1145579,
     "numero_convocatoria": "944018",
     "descripcion": "Ayudas, en régimen de concurrencia competitiva, para proyectos arqueológicos en el exterior de septiembre de 2026 a febrero de 2028.",
@@ -21384,23 +20976,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/942582",
     "slug": "942582-ayudas-economicas-para-el-fomento-de-la-practica-deportiva-destinadas",
     "url": "https://subvenciones.devetty.es/ayuda/942582-ayudas-economicas-para-el-fomento-de-la-practica-deportiva-destinadas?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1146105,
-    "numero_convocatoria": "944544",
-    "descripcion": "AYUDAS PARA LA ADQUISICIÓN DE JUGUETES NAVIDAD 2026-2027",
-    "fecha_recepcion": "2026-11-24",
-    "organismo": "AYUNTAMIENTO DE LLERENA",
-    "nivel1": "LOCAL",
-    "nivel2": "LLERENA",
-    "importe": 2000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Servicios Sociales y Promoción Social",
-    "fecha_inicio_solicitud": "2026-11-30",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944544",
-    "slug": "944544-ayudas-para-la-adquisicion-de-juguetes-navidad-2026-2027",
-    "url": "https://subvenciones.devetty.es/ayuda/944544-ayudas-para-la-adquisicion-de-juguetes-navidad-2026-2027?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1146103,
@@ -22032,23 +21607,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/944290-convocatoria-subvenciones-concurrencia-competitiva-para-proyectos-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1145850,
-    "numero_convocatoria": "944289",
-    "descripcion": "CONVOCATORIA PÚBLICA PARA EL OTORGAMIENTO DE AYUDAS ECONÓMICAS PARA FAMILIAS CON NIÑOS QUE ASISTEN AL COMEDOR DE LA ESCUELA DE CAMPLLONG",
-    "fecha_recepcion": "2026-11-24",
-    "organismo": "AYUNTAMIENTO DE CAMPLLONG",
-    "nivel1": "LOCAL",
-    "nivel2": "CAMPLLONG",
-    "importe": 2810,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-12-01",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944289",
-    "slug": "944289-convocatoria-publica-para-el-otorgamiento-de-ayudas-economicas-para",
-    "url": "https://subvenciones.devetty.es/ayuda/944289-convocatoria-publica-para-el-otorgamiento-de-ayudas-economicas-para?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1145849,
     "numero_convocatoria": "944288",
     "descripcion": "Resolución de la Dirección General de Trabajo Autónomo y Economía Social, por la que se efectúa la convocatoria para el año 2026, de los «Premios al Trabajo Autónomo en Andalucía»",
@@ -22423,23 +21981,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/944854-resolucion-de-25-de-noviembre-de-2026-de-la-secretaria-de-estado-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1146409,
-    "numero_convocatoria": "944848",
-    "descripcion": "Convocatoria de las Primeras Olimpiadas de Turismo. Fase local de la Universidad de Castilla-La Mancha. Facultad de Ciencias Sociales de Cuenca. Universidad de Castilla-La Mancha. Año 2026",
-    "fecha_recepcion": "2026-11-25",
-    "organismo": "UNIVERSIDAD DE CASTILLA-LA MANCHA",
-    "nivel1": "OTROS",
-    "nivel2": "UNIVERSIDAD DE CASTILLA-LA MANCHA",
-    "importe": 600,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-11-25",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944848",
-    "slug": "944848-convocatoria-de-las-primeras-olimpiadas-de-turismo-fase-local-de-la",
-    "url": "https://subvenciones.devetty.es/ayuda/944848-convocatoria-de-las-primeras-olimpiadas-de-turismo-fase-local-de-la?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1146402,
     "numero_convocatoria": "944841",
     "descripcion": "CONCESIÓN DE SUBVENCIONES A ENTIDADES CIUDADANAS Y GRUPOS ESTABLES EN EL ÁMBITO CULTURAL DURANTE EL AÑO 2026",
@@ -22727,23 +22268,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944743",
     "slug": "944743-resolucion-de-la-secretaria-de-estado-de-cultura-por-la-que-se",
     "url": "https://subvenciones.devetty.es/ayuda/944743-resolucion-de-la-secretaria-de-estado-de-cultura-por-la-que-se?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1146296,
-    "numero_convocatoria": "944735",
-    "descripcion": "Resolución, de 25 de noviembre de 2026, de la Vicerrectora de Formación Permanente y Ext. Universitaria de la Universidad de La Rioja, por la que se establecen las bases reguladoras y se convocan 200 becas del Programa “Becas Santander Unirioja Deportes\"",
-    "fecha_recepcion": "2026-11-25",
-    "organismo": "UNIVERSIDAD DE LA RIOJA",
-    "nivel1": "OTROS",
-    "nivel2": "UNIVERSIDAD DE LA RIOJA",
-    "importe": 10000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944735",
-    "slug": "944735-resolucion-de-25-de-noviembre-de-2026-de-la-vicerrectora-de",
-    "url": "https://subvenciones.devetty.es/ayuda/944735-resolucion-de-25-de-noviembre-de-2026-de-la-vicerrectora-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1146294,
@@ -23103,23 +22627,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/944620-resolucion-de-20-11-2026-subvenciones-para-el-desarrollo-de-proyectos?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1146179,
-    "numero_convocatoria": "944618",
-    "descripcion": "Convocatoria subvenciones deportistas locales, año 2026",
-    "fecha_recepcion": "2026-11-25",
-    "organismo": "AYUNTAMIENTO DE PERALTA/AZKOIEN",
-    "nivel1": "LOCAL",
-    "nivel2": "PERALTA/AZKOIEN",
-    "importe": 2000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Otras Prestaciones económicas",
-    "fecha_inicio_solicitud": "2026-11-25",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944618",
-    "slug": "944618-convocatoria-subvenciones-deportistas-locales-ano-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/944618-convocatoria-subvenciones-deportistas-locales-ano-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1146178,
     "numero_convocatoria": "944617",
     "descripcion": "CONVOCATORIA PÚBLICA DE SUBVENCIONES EN MATERIA DE AGRICULTURA PARA LA COMPRA DE AZUFRE PARA LA VIÑA EN FUENCALIENTE DE LA PALMA CORRESPONDIENTE AL EJERCICIO 2026",
@@ -23426,23 +22933,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/945115-ayudas-para-la-promocion-de-los-productos-agricolas-y-alimentarios-en?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1146671,
-    "numero_convocatoria": "945110",
-    "descripcion": "SUBVENCIÓN POR CONCURRENCIA COMPETITIVA - PARTICIPACIÓN DE CARROZAS EN LA CABALGATA DE REYES NAVIDAD 2026/2027",
-    "fecha_recepcion": "2026-11-26",
-    "organismo": "AYUNTAMIENTO DE TARANCÓN",
-    "nivel1": "LOCAL",
-    "nivel2": "TARANCÓN",
-    "importe": 3086.4,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-11-28",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945110",
-    "slug": "945110-subvencion-por-concurrencia-competitiva-participacion-de-carrozas-en",
-    "url": "https://subvenciones.devetty.es/ayuda/945110-subvencion-por-concurrencia-competitiva-participacion-de-carrozas-en?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1146667,
     "numero_convocatoria": "945106",
     "descripcion": "Ayudas para la promoción de los productos agrícolas y alimentarios en regímenes de calidad, para el periodo 2027-2028 - Convocatoria 2027",
@@ -23543,23 +23033,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945058",
     "slug": "945058-resolucion-de-la-vicerrectora-de-investigacion-de-la-universidad-de",
     "url": "https://subvenciones.devetty.es/ayuda/945058-resolucion-de-la-vicerrectora-de-investigacion-de-la-universidad-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1146618,
-    "numero_convocatoria": "945057",
-    "descripcion": "GC CONVOCATORIA DE SUBVENCIONES PARA LA REPOSICIÓN DE LOS DAÑOS SUFRIDOS EN EXPLOTACIONES AGRÍCOLAS Y GANADERAS AFECTADAS POR LA BORRASCA “THERESE” 2026, QUE HAN SIDO DECLARADOS AL CABILDO DE GRAN CANARIA.",
-    "fecha_recepcion": "2026-11-26",
-    "organismo": "CABILDO INSULAR DE GRAN CANARIA",
-    "nivel1": "LOCAL",
-    "nivel2": "CABILDO INSULAR DE GRAN CANARIA",
-    "importe": 4000000,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Agricultura, Pesca y Alimentación",
-    "fecha_inicio_solicitud": "2026-12-01",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945057",
-    "slug": "945057-gc-convocatoria-de-subvenciones-para-la-reposicion-de-los-danos",
-    "url": "https://subvenciones.devetty.es/ayuda/945057-gc-convocatoria-de-subvenciones-para-la-reposicion-de-los-danos?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1146617,
@@ -24939,23 +24412,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/945629-resolucion-de-30-de-noviembre-de-2026-de-la-direccion-general-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1147178,
-    "numero_convocatoria": "945617",
-    "descripcion": "Ayudas para Tratamientos Psicopedagógicos 2027",
-    "fecha_recepcion": "2026-11-30",
-    "organismo": "AYUNTAMIENTO DE BENIDORM",
-    "nivel1": "LOCAL",
-    "nivel2": "BENIDORM",
-    "importe": 210000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Educación",
-    "fecha_inicio_solicitud": "2026-11-30",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945617",
-    "slug": "945617-ayudas-para-tratamientos-psicopedagogicos-2027",
-    "url": "https://subvenciones.devetty.es/ayuda/945617-ayudas-para-tratamientos-psicopedagogicos-2027?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1147169,
     "numero_convocatoria": "945608",
     "descripcion": "Convocatoria de movilidad internacional “Programas propios” para estudiantes en la modalidad de estudios y prácticas curriculares. Curso académico 2027/28.",
@@ -24971,23 +24427,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945608",
     "slug": "945608-convocatoria-de-movilidad-internacional-programas-propios-para",
     "url": "https://subvenciones.devetty.es/ayuda/945608-convocatoria-de-movilidad-internacional-programas-propios-para?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1147165,
-    "numero_convocatoria": "945604",
-    "descripcion": "I Edición del \"Concurso de Escaparates Navideños de Comercios de Huelva\" 2026",
-    "fecha_recepcion": "2026-11-30",
-    "organismo": "AYUNTAMIENTO DE HUELVA",
-    "nivel1": "LOCAL",
-    "nivel2": "HUELVA",
-    "importe": 4323,
-    "beneficiario": "Autónomos y pymes",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": "2026-12-01",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945604",
-    "slug": "945604-i-edicion-del-concurso-de-escaparates-navidenos-de-comercios-de",
-    "url": "https://subvenciones.devetty.es/ayuda/945604-i-edicion-del-concurso-de-escaparates-navidenos-de-comercios-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1147155,
@@ -25889,23 +25328,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945863",
     "slug": "945863-ayudas-para-el-sector-agricola-en-materia-de-sanidad-vegetal-2027",
     "url": "https://subvenciones.devetty.es/ayuda/945863-ayudas-para-el-sector-agricola-en-materia-de-sanidad-vegetal-2027?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1147420,
-    "numero_convocatoria": "945859",
-    "descripcion": "BASES REGULADORAS Y CONVOCATORIA DE LOS PREMIOS QUE SE OTORGUEN CON MOTIVO DEL CONCURSO DE CARROZAS BATALLA DE FLORES 2027.",
-    "fecha_recepcion": "2026-12-01",
-    "organismo": "AYUNTAMIENTO DE LAREDO",
-    "nivel1": "LOCAL",
-    "nivel2": "LAREDO",
-    "importe": 196272,
-    "beneficiario": "Asociaciones y entidades sin ánimo de lucro",
-    "finalidad": "Comercio, Turismo y Pymes",
-    "fecha_inicio_solicitud": "2026-11-15",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945859",
-    "slug": "945859-bases-reguladoras-y-convocatoria-de-los-premios-que-se-otorguen-con",
-    "url": "https://subvenciones.devetty.es/ayuda/945859-bases-reguladoras-y-convocatoria-de-los-premios-que-se-otorguen-con?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1147417,
@@ -27387,23 +26809,6 @@
     "url": "https://subvenciones.devetty.es/ayuda/946740-resolucion-de-02122026-convocatoria-proyectos-inclusion-social?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
-    "id": 1148295,
-    "numero_convocatoria": "946734",
-    "descripcion": "CONVOCATORIA PARA EL CONCURSO DE BELENES 2026",
-    "fecha_recepcion": "2026-12-03",
-    "organismo": "AYUNTAMIENTO DE TORDERA",
-    "nivel1": "LOCAL",
-    "nivel2": "TORDERA",
-    "importe": 650,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": null,
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946734",
-    "slug": "946734-convocatoria-para-el-concurso-de-belenes-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/946734-convocatoria-para-el-concurso-de-belenes-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
     "id": 1148286,
     "numero_convocatoria": "946725",
     "descripcion": "Subvenciones para la redacción de planes municipales de actuación ante riesgos de inundación y actuaciones preventivas de la peligrosidad por inundación en terrenos de titularidad municipal o en tramos de su competencia, para el periodo 2027-2028.",
@@ -27436,23 +26841,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946721",
     "slug": "946721-ayudas-de-investigacion-para-la-mejora-de-la-formacion-inicial-de",
     "url": "https://subvenciones.devetty.es/ayuda/946721-ayudas-de-investigacion-para-la-mejora-de-la-formacion-inicial-de?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1148273,
-    "numero_convocatoria": "946712",
-    "descripcion": "Premios y concursos - Concurso de escaparates 2026",
-    "fecha_recepcion": "2026-12-03",
-    "organismo": "AYUNTAMIENTO DE ALOVERA",
-    "nivel1": "LOCAL",
-    "nivel2": "ALOVERA",
-    "importe": 1000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-12-09",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946712",
-    "slug": "946712-premios-y-concursos-concurso-de-escaparates-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/946712-premios-y-concursos-concurso-de-escaparates-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1148267,
@@ -27504,23 +26892,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946701",
     "slug": "946701-bases-y-convocatoria-de-subvenciones-a-entidades-deportivas",
     "url": "https://subvenciones.devetty.es/ayuda/946701-bases-y-convocatoria-de-subvenciones-a-entidades-deportivas?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1148260,
-    "numero_convocatoria": "946699",
-    "descripcion": "Concurso de decoración navideña fachadas, balcones y exteriores 2026",
-    "fecha_recepcion": "2026-12-03",
-    "organismo": "AYUNTAMIENTO DE ALOVERA",
-    "nivel1": "LOCAL",
-    "nivel2": "ALOVERA",
-    "importe": 1000,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-12-09",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/946699",
-    "slug": "946699-concurso-de-decoracion-navidena-fachadas-balcones-y-exteriores-2026",
-    "url": "https://subvenciones.devetty.es/ayuda/946699-concurso-de-decoracion-navidena-fachadas-balcones-y-exteriores-2026?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1148251,
@@ -29459,23 +28830,6 @@
     "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947446",
     "slug": "947446-concurso-de-microrrelatos-villa-de-canet-den-berenguer",
     "url": "https://subvenciones.devetty.es/ayuda/947446-concurso-de-microrrelatos-villa-de-canet-den-berenguer?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
-  },
-  {
-    "id": 1149006,
-    "numero_convocatoria": "947445",
-    "descripcion": "XXIX concurso de postales de navidad del Ayuntamiento de Benigànim",
-    "fecha_recepcion": "2026-12-09",
-    "organismo": "AYUNTAMIENTO DE BENIGÀNIM",
-    "nivel1": "LOCAL",
-    "nivel2": "BENIGÀNIM",
-    "importe": 600,
-    "beneficiario": "Personas físicas",
-    "finalidad": "Cultura",
-    "fecha_inicio_solicitud": "2026-12-09",
-    "fecha_fin_solicitud": "2026-12-15",
-    "url_bdns": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/947445",
-    "slug": "947445-xxix-concurso-de-postales-de-navidad-del-ayuntamiento-de-beniganim",
-    "url": "https://subvenciones.devetty.es/ayuda/947445-xxix-concurso-de-postales-de-navidad-del-ayuntamiento-de-beniganim?utm_source=github&utm_medium=dataset&utm_campaign=subvenciones"
   },
   {
     "id": 1149000,
