@@ -201,6 +201,8 @@ ORDER BY total_plazas DESC;
 - `enlace_oficial`: Enlace directo al expediente en contrataciondelestado.es.
 - `slug` / `url`: Ficha de la licitación en LicitacionesAlerta.
 
+Si eres pyme o autónomo, consulta la [guía gratuita para configurar alertas de licitaciones públicas por CPV y provincia](https://licitacionesalerta.es/blog/alertas-de-licitaciones-publicas-como-configurarlas?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana&utm_content=placsp_guide).
+
 </details>
 
 ---
