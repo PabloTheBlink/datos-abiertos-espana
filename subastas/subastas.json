@@ -2465,23 +2465,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r4186001573-25-pleno-dominio-finca-registral-56450-ur-dona-manuela-27?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268384",
-    "organismo": "Sección Civil TI Orihuela. Plz.n 2 - ORIHUELA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-10T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-20T19:50:39+01:00",
-    "tipo_bien_label": "Finca rústica",
-    "descripcion_corta": "RUSTICA.- Tierra campo secano en blanco, parte laborable y parte destinada a vertientes, pastos situada en el término de Bigastro, parte de la Hacienda Lo Fondista, con una superficie de cinco mil metros cuadrados. Linda Este y Oeste, con parcelas segregadas, al Norte con Lomas propiedad del Ayuntamiento de Bigastro y al Sur, con resto de finca matriz propiedad de \"Mediterráneo Horizonte, Sociedad Limitada\"",
-    "direccion": "POLIGONO 2, PARCELA 128, CAÑADA ANDREA",
-    "provincia": "Alicante/Alacant",
-    "valor_subasta": 23718,
-    "puja_minima": null,
-    "deposito": 1185.9,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268384&ver=1",
-    "slug": "sub-ja-2026-268384-rustica-tierra-campo-secano-en-blanco-parte-laborable-y",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268384-rustica-tierra-campo-secano-en-blanco-parte-laborable-y?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-264805",
     "organismo": "Sección Familia TI Barakaldo. Plz.n 2 - BARAKALDO",
     "estado": "Celebrándose",
@@ -5100,23 +5083,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-262139-lote-unicourbana-entidad-numero-treinta-y-ocho-situacion?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-262554",
-    "organismo": "Sección Civil e Instrucción TI Benavente. Plz.n 2 - BENAVENTE",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-08T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-28T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FINCA REGISTRAL Nº 31.065 del Registro de la Propiedad de Benavente. CRU 49002001749772",
-    "direccion": "CALLE MIGUEL DELIBES 70-72",
-    "provincia": "Zamora",
-    "valor_subasta": 111987.85,
-    "puja_minima": null,
-    "deposito": 5599.39,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-262554&ver=1",
-    "slug": "sub-ja-2026-262554-finca-registral-no-31065-del-registro-de-la-propiedad-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-262554-finca-registral-no-31065-del-registro-de-la-propiedad-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-262756",
     "organismo": "Unidad de Subastas Judiciales Región de Murcia - MURCIA",
     "estado": "Celebrándose",
@@ -6067,23 +6033,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269546&ver=1",
     "slug": "sub-ja-2026-269546-subasta-con-varios-lotes-lote-1-lote-num1-que-lo-forman",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269546-subasta-con-varios-lotes-lote-1-lote-num1-que-lo-forman?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-269549",
-    "organismo": "Sección Civil e Instrucción TI Viveiro. Plz.n 1 - VIVEIRO",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-08T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-28T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "FINCA Registro de la Propiedad de Viveiro, Tomo 789, Libro 309, Folio 199. Finca número 31.743.",
-    "direccion": "LUGAR LAPIDO NUM13",
-    "provincia": "Lugo",
-    "valor_subasta": 129967,
-    "puja_minima": null,
-    "deposito": 6498.35,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269549&ver=1",
-    "slug": "sub-ja-2026-269549-finca-registro-de-la-propiedad-de-viveiro-tomo-789-libro",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269549-finca-registro-de-la-propiedad-de-viveiro-tomo-789-libro?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-269553",
@@ -9469,23 +9418,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-260364-finca-no-4526-de-roda-de-ter-registro-de-la-propiedad-vic?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-260856",
-    "organismo": "Sección Civil e Instruc TI Ávila. Plz.n 5 - AVILA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "URBANA.- URBANA: NÚMERO CIENTO SIETE.- VIVIENDA LETRA A de la planta cuarta en orden de construcción, tercera de viviendas en orden de construcción, de la FASE TERCERA del Conjunto Urbanístico en Ávila, con fachadas a las calles Maestre Juan de Secaduras y Cantero Juan de Mondragón, integrado por dos bloques, con un portal cada uno de ellos, denominados SEIS y SIETE, a los que corresponden los números CUATRO Y TRES, respectivamente, de dichas calles en que se enclavan. Tiene su acceso por el bloque o portal número seis de la Fase Tercera, hoy Calle Maestre Juan de Secaduras, número cuatro. Comprende una superficie útil de cuarenta y siete metros y once decímetros cuadrados y consta de varias habitaciones, servicios, un baño, terraza y tendedero.",
-    "direccion": "calle Maestre Juan de Secaduras 4-4ºA",
-    "provincia": "Ávila",
-    "valor_subasta": 33115.77,
-    "puja_minima": null,
-    "deposito": 1655.78,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-260856&ver=1",
-    "slug": "sub-ja-2026-260856-urbana-urbana-numero-ciento-siete-vivienda-letra-a-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-260856-urbana-urbana-numero-ciento-siete-vivienda-letra-a-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-261170",
     "organismo": "Sección Civil e Instrucción TI Linares. Plz.n 5 - LINARES",
     "estado": "Celebrándose",
@@ -9860,23 +9792,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267103-fr-5837-rp-de-madrid-no-53-c-belzunegui-no-52-portal-1?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-267208",
-    "organismo": "Sección Civil e Instrucción TI Carmona. Plz.n 3 - CARMONA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Solar",
-    "descripcion_corta": "PARCELA NUM 140 Polígono Industrial Suroeste “Brenes”, uso ALMACEN, superficie construida 788 m",
-    "direccion": "PARCELA 140, POLIGONO INDUSTRIAL SUROESTE \"BRENES\"",
-    "provincia": "Sevilla",
-    "valor_subasta": 274673.76,
-    "puja_minima": null,
-    "deposito": 13733.68,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-267208&ver=1",
-    "slug": "sub-ja-2026-267208-parcela-num-140-poligono-industrial-suroeste-brenes-uso",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-267208-parcela-num-140-poligono-industrial-suroeste-brenes-uso?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-267236",
     "organismo": "Sección Civil e Instrucción TI Vera. Plz.n 4 - VERA",
     "estado": "Celebrándose",
@@ -10149,23 +10064,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268170-id-lote-268170l01-finca-registral-3963-vivienda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-268180",
-    "organismo": "Servicio de Gestión Subastas de Murcia - MURCIA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Id. lote. 268180L01. Finca registral 5239. Piso, con plaza de garaje y trastero, en Santomera (vivienda habitual de los demandados)",
-    "direccion": "c/ Villa Conchita, 6",
-    "provincia": "Murcia",
-    "valor_subasta": 115039,
-    "puja_minima": null,
-    "deposito": 5751.95,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268180&ver=1",
-    "slug": "sub-ja-2026-268180-id-lote-268180l01-finca-registral-5239-piso-con-plaza",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268180-id-lote-268180l01-finca-registral-5239-piso-con-plaza?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-268341",
     "organismo": "Sección Civil e Instruc TI Arenys de Mar. Plz.n 5 - ARENYS MAR",
     "estado": "Celebrándose",
@@ -10368,23 +10266,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268573&ver=1",
     "slug": "sub-ja-2026-268573-subasta-con-varios-lotes-lote-1-lote-1-finca-registral-no",
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268573-subasta-con-varios-lotes-lote-1-lote-1-finca-registral-no?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-268637",
-    "organismo": "Sec. Civil e Inst. TI El Vendrell. Plz.n 1 - EL VENDRELL",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "vivienda",
-    "direccion": "c/Senia nº 16, Urb. Oasis",
-    "provincia": "Tarragona",
-    "valor_subasta": 405000,
-    "puja_minima": null,
-    "deposito": 20250,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268637&ver=1",
-    "slug": "sub-ja-2026-268637-vivienda",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268637-vivienda?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-268690",
@@ -11322,23 +11203,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269412-subasta-con-varios-lotes-lote-1-finca-29935-inscrita-en-el?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-269420",
-    "organismo": "Sección Civil TI Madrid. Plz.n 100 - MADRID",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Local comercial",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: URBANA.- DIECISIETE. LOCAL COMERCIAL NÚMERO SEIS, en planta primera, con frente a la calle del Caballero de Gracia, de la casa en Madrid, Gran Vía número quince. Ocupa una superficie aproximada de 129,81 metros cuadrados. Linda: Frene, calle Caballero de Gracia; Derecha, mirando desde dicha calle, local comercial número siete, Izquierda, local comercial número cinco, y fondo, con el mismo local número cinco, el patio central derecho posterior de la finca y vestíbulo de la escalera por donde tiene su acceso. CUOTA.- Tiene una cuota de participación en los gastos y elementos comunes de 1,54 por ciento. INSCRIPCIÓN.- Tomo 2497, libro 95, folio 77, finca número 4538 del Registro de la Propiedad de Madrid número veintiocho. Lote 2: URBANA PISO O VIVIENDA BAJO LETRA A DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN DE LA CERCA EN COLLADO VILLALBA (MADRID) se encuentra situado en planta baja del edificio en que radica y ocupa una superficie construida, aproximada de 100,31 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la planta de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con portal de la casa y la vivienda Letra D, de esta planta y casa; a la derecha, entrando con vivienda letra B, de esta planta y casa; a la izquierda con zona sin edificar, y al fondo con zona sin edificar. Cuota: Representa una cuota en la casa de 6,112 por ciento; y en la Supracomunidad de 0,160 por ciento. INSCRÍPCÍÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2790, libro 673, folio 164, finca 11.244. Lote 3: URBANA.- PISO O VIVIENDA BAJO LETRA B DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta baja del edificio en que radica y ocupa una superficie construida, aproximada, de 100,82 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la plata cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con portal y escalera de la casa y la vivienda letra C, de esta misma planta y casa; a la derecha, entrando, con zona sin edificar; a la izquierda, con la vivienda Letra A de esta misma planta y casa; y al fondo, con zona sin edificar. CUOTA: Representa una cuota en la casa de 6,143 por ciento; y en la Supracomunidad de 0,161 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2.700, libro 583, folio 10, finca número 11.245. Lote 4: URBANA.- LOCAL COMERCIAL LETRA C DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta baja del edificio en que radica y ocupa una superficie construida, aproximada, de 202,4 metros cuadrados, incluidos los servicios comunes y los dos cuartos trasteros. Consta del local comercial propiamente dicho y de un cuarto de aseo. A este local le es inherente los dos cuartos trasteros e inseparables que se encuentran situados en la planta de cubierta del edificio. Linda: al frente, por donde tiene su entrada, con el portal de la casa, con el cuarto de contadores, con las viviendas letras A y B de esta misma planta y casa y con zona sin edificar; por la derecha entrando, con zona sin edificar; por la izquierda, con la medianería del Bloque 31; y por el fondo con zona sin edificar. CUOTA: Representa una cuota en la casa de 12,335 por ciento; y en la Supracomunidad de 0,324 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2.700, libro 583, folio 13, finca 11.246. Lote 5: URBANA.- PISO O VIVIENDA PRIMERO LETRA A DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta primera del edificio en que radica y ocupa una superficie construida, aproximada, de 104,74 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la plata de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, rellano de la escalera y la vivienda letra D, de esta planta y casa; a la derecha entrando, con la vivienda letra B, de esta planta y casa; a la izquierda, con zona no edificada; y al fondo, con una zona no edificada. CUOTA: Representa una cuota en la casa de 6,382 por ciento; y en la Supracomunidad de 0,168 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2.700, libro 583, folio 16, finca número 11.247. Lote 6: URBANA.- PISO O VIVIENDA PRIMERO LETRA B DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta primera del edificio en que radica y ocupa una superficie construida, aproximada, de 100,82 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la plata cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con rellano de escalera de la casa y vivienda letra C, de esta misma planta y casa; a la derecha, entrando, con zona no edificada; a la izquierda, con la vivienda letra A de esta misma planta y casa; y al fondo, con zona no edificada. CUOTA: Representa una cuota en la casa de 6,143 por ciento; y en la Supracomunidad de 0,161 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2.700, libro 583, folio 19, finca número 11.248. Lote 7: URBANA.- PISO O VIVIENDA PRIMERO LETRA C DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta primera del edificio en que radica y ocupa una superficie construida, aproximada, de 100,90 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la plata de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con rellano de escalera y la vivienda letra B de esta planta y casa; a la derecha entrando, con la vivienda letra D, de esta planta y casa, a la izquierda, con medianería del Bloque número 31; al fondo con zona sin edificar. CUOTA: Representa una cuota en la casa de 6,148 por ciento; y en la Supracomunidad de 0,162 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2.700, libro 583, folio 22, finca número 11.249. Lote 8: URBANA.- PISO O VIVIENDA SEGUNDO LETRA A DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA MADRID. Se encuentra situado en la planta segunda del edificio en que radica y ocupa una superficie construida aproximada de 104,73 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que es inherente e inseparable y se encuentra situado en la planta de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente con rellano de escalera y la vivienda letra D, de esta misma planta y casa; a la derecha, entrando, con la vivienda letra B de esta planta y casa; a la izquierda con zona no edificada; y al fondo con zona no edificada. INSCRÍPCÍÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2851, libro 734, folio 177, finca número 11.251. Lote 9: URBANA.- PISO O IVIENDA SEGUNDO LETRA B DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta segunda del edificio en que radica y ocupa una superficie construida, aproximada de 100,89 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la planta de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con rellano de escalera y la vivienda letra C de esta planta y casa; y al fondo, con zona sin edificar. CUOTA: Representa una cuota en la casa de 6,147 por ciento; y en la Supracomunidad de 0,162 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, tomo 2.700, libro 583, folio 31, finca número 11.252. Lote 10: URBANA.- PISO O VIVIENDA SEGUNDO LETRA C DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA MADRID. Se encuentra situado en la planta segunda del edificio en que radica y ocupa una superficie construida, aproximada, de 100,82 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la planta de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con rellano de escalera y la vivienda letra B, de esta misma planta y casa; a la derecha, entrando, con la vivienda letra D de esta planta y casa; a la izquierda con medianería del Bloque número 31; al fondo con zona sin edificar. CUOTA: Representa una cuota en la casa de 6,143 por ciento; y en la Supracomunidad de 0,161 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2851, libro 734, folio 183, finca número 11.253. Lote 11: URBANA: PISO O VIVIENDA SEGUNDO LETRA DE DEL BLOQUE NÚMERO 30 DE LA URBANIZACIÓN LA CERCA EN COLLADO VILLALBA (MADRID). Se encuentra situado en la planta segunda del edificio en que radica y ocupa una superficie construida, aproximada, de 104,66 metros cuadrados, incluidos los servicios comunes y el cuarto trastero que le es inherente, situado en la plata de cubierta del edificio. Consta de vestíbulo, comedor-estar, tres dormitorios, cuarto de baño, cocina y dos terrazas, una de ellas tendedero. Linda: al frente, con rellano de la escalera y la vivienda letra A, de esta misma planta y casa; a la derecha, entrando, con zona sin edificar; a la izquierda, con la vivienda Letra C de esta misma planta y casa; y al fondo, con zona sin edificar. CUOTA: Representa una cuota en la casa de 6,377 por ciento; y en la Supracomunidad de 0,168 por ciento. INSCRIPCIÓN: Inscrita en el Registro de la Propiedad de Collado Villalba número 1, al tomo 2.700, libro 583, folio 37, finca número 11.254. Lote 12: PARCELA DE TERRENO, DESTINADA A ZONA COMERCIAL, situada en la calle Geranio nº 1 de la Urbanización de Villamolinos, en término municipal de ARROYOMOLINOS, Madrid, con una superficie de 2.131 metros y 43 decímetros cuadrados, aproxim, que actualmente linda: al frente, c/ Geranio y zona de protección de ¿Iberduero, S.A.¿, derecha entrando, parcela ciento veintinueve; izquierda, confluencia de la finca ¿Valdefuentes, S.A.¿ y zona de protección de ¿Iberduero, S.A.¿; y fondo ¿Valdefuentes, S.A.¿. Sobre la parcela descrita existe construido el siguiente edificio de 3 PLANTAS: SEMISÓTANO, P BAJA Y P ALTA. La p. semisótano se destina a todos los servicios de cocina, aseos, para empleados, comedor de empleados, almacenes, tanatorio capilla y garaje. La planta semisótano habitable es de ciento dieciséis metros, quince decímetros cuadrados, la del garaje de doscientos cincuenta y un metros, cuatro decímetros cuadrados, y la del porche, también en esta planta, de cuarenta y ocho metros, dieciséis decímetros cuadrados. La planta baja se destina a administración, despacho de dirección, asistencia médica, sala de TV, comedor, dieciocho habitaciones y nueve baños. La superficie construida en esta planta es de seiscientos noventa metros, cuarenta y cinco decímetros cuadrados. Y la planta alta, se destina a TV, comedor, asistencia médica, doce habitaciones y seis baños. La superficie construida en esta planta es de 436 metros y 30 d decímetros cuadrados. El resto, zona ajardinada.",
-    "direccion": "C. Gran Vía, nº 15, local planta primera",
-    "provincia": "Madrid",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269420&ver=1",
-    "slug": "sub-ja-2026-269420-subasta-con-varios-lotes-lote-1-urbana-diecisiete-local",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269420-subasta-con-varios-lotes-lote-1-urbana-diecisiete-local?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2026-269421",
     "organismo": "Sección Civil e Instrucción TI Vera. Plz.n 1 - VERA",
     "estado": "Celebrándose",
@@ -11543,23 +11407,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269556-urbana-entidad-numero-veintiuno-plaza-de-aparcamiento?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-269643",
-    "organismo": "Sección Civil e Instrucción TI Sigüenza. Plz.n 1 - SIGUENZA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Solar",
-    "descripcion_corta": "Finca 9138 inscrita en el Registro de la Propiedad de Sigüenza, al tomo 1.207, libro 70, folio 137, finca número 9.138, inscripción 3ª",
-    "direccion": "Carretera de Bujalaro 48",
-    "provincia": "Guadalajara",
-    "valor_subasta": 65092.5,
-    "puja_minima": null,
-    "deposito": 3254.62,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-269643&ver=1",
-    "slug": "sub-ja-2026-269643-finca-9138-inscrita-en-el-registro-de-la-propiedad-de",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-269643-finca-9138-inscrita-en-el-registro-de-la-propiedad-de?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JC-2026-261156",
     "organismo": "Servicio de Gestión Subastas de Murcia - MURCIA",
     "estado": "Celebrándose",
@@ -11677,23 +11524,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JV-2026-269498&ver=1",
     "slug": "sub-jv-2026-269498-subasta-vehiculo-rolls-royce",
     "url": "https://subastas.devetty.es/subasta/sub-jv-2026-269498-subasta-vehiculo-rolls-royce?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-NH-2026-1656078",
-    "organismo": "Notaría de María del Pilar Berral Casas - Murcia",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-12-01T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-21T18:00:00+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Ver detalle en contenido subasta",
-    "direccion": "CL AMBAR, PT 3 PARC 246, 30155 BAÑOS Y MENDIGO- MURCIA",
-    "provincia": "Murcia",
-    "valor_subasta": 247301,
-    "puja_minima": 247301,
-    "deposito": 74190.3,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-NH-2026-1656078&ver=1",
-    "slug": "sub-nh-2026-1656078-ver-detalle-en-contenido-subasta",
-    "url": "https://subastas.devetty.es/subasta/sub-nh-2026-1656078-ver-detalle-en-contenido-subasta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-RC-2026-100020012020",
