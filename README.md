@@ -123,6 +123,15 @@ ORDER BY total_plazas DESC;
 
 ---
 
+## ⚙️ API y automatización bajo demanda (Apify)
+
+Si necesitas filtrar licitaciones a medida, ejecutar extracciones bajo demanda por API/webhook o integrar contrataciones públicas de España y la UE directamente en tu pipeline (n8n, Make, Zapier o Python/JS), también publicamos dos actores listos para producción en Apify Store con pago por resultado:
+
+- **[PLACSP Spain Tenders Scraper](https://apify.com/devetty/placsp-spain-tenders-scraper?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana&utm_content=apify_placsp)**: Extracción bajo demanda de licitaciones de la Plataforma de Contratación del Sector Público (PLACSP) filtrable por CPV, provincia, organismo o presupuesto, con salida estructurada en JSON/CSV y API REST.
+- **[EU TED Tenders Scraper](https://apify.com/devetty/eu-ted-tenders-scraper?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana&utm_content=apify_ted)**: Extracción automatizada de licitaciones públicas europeas desde Tenders Electronic Daily (TED) por país, CPV y tipo de contrato.
+
+---
+
 ## 📐 Estructura y Esquema de Campos
 
 <details>
@@ -245,7 +254,7 @@ Este repositorio forma parte de la red de proyectos y microaplicaciones de datos
 - **[Subvenciones Devetty](https://subvenciones.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: Radar de ayudas públicas, subvenciones y fondos europeos para pymes y autónomos.
 - **[Oposiciones Devetty](https://oposiciones.devetty.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: Directorio actualizado de empleo público y convocatorias del Estado.
 - **[LicitacionesAlerta](https://licitacionesalerta.es?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: Monitor y alertas diarias de contratación pública de la PLACSP.
-- **[Actores de Scrapers en Apify](https://apify.com/pablotheblink?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: Actores listos para producción para extraer licitaciones de PLACSP y TED Europa a escala.
+- **[Actores de Scrapers en Apify](https://apify.com/devetty/placsp-spain-tenders-scraper?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana&utm_content=apify_placsp)**: Extracción bajo demanda por API de licitaciones de [PLACSP España](https://apify.com/devetty/placsp-spain-tenders-scraper?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana&utm_content=apify_placsp) y [TED Europa](https://apify.com/devetty/eu-ted-tenders-scraper?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana&utm_content=apify_ted).
 
 ---
 
