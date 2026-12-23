@@ -221,6 +221,17 @@ python3 scripts/validate.py --check-sources
 
 ---
 
+## 📚 Guías con datos oficiales
+
+Análisis con cifras actualizadas a partir de estos mismos datasets:
+
+- **[Precio de la gasolina y el diésel en España por provincia](https://fuelspot.devetty.es/precio-gasolina-y-diesel-espana-por-provincia?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: estaciones por carburante, provincia y marca.
+- **[Subastas de viviendas del BOE en 2026](https://subastas.devetty.es/blog/subastas-viviendas-boe-2026-provincias-precios-y-cargas?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: provincias, valores, depósitos y cargas.
+- **[Subvenciones abiertas por finalidad y comunidad autónoma](https://subvenciones.devetty.es/blog/subvenciones-abiertas-por-finalidad-y-comunidad-autonoma-2026?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: convocatorias de la BDNS por finalidad, territorio y beneficiario.
+- **[Oposiciones del BOE en 2026 por grupo, ministerio y provincia](https://oposiciones.devetty.es/blog/oposiciones-boe-2026-plazas-por-grupo-ministerio-y-provincia?utm_source=github&utm_medium=readme&utm_campaign=datos-abiertos-espana)**: procesos, plazas y ámbito territorial.
+
+---
+
 ## ⚖️ Licencia y Atribución
 
 - **Fuentes oficiales:** Los datos originales proceden de fuentes públicas de la Administración General del Estado:
