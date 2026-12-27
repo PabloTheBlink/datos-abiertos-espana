@@ -6324,23 +6324,6 @@
     "url": "https://subastas.devetty.es/subasta/sub-at-2026-26r4186001573-25-pleno-dominio-finca-registral-56450-ur-dona-manuela-27?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
-    "id": "SUB-JA-2026-266807",
-    "organismo": "Sección Civil TI Torrevieja. Plz.n 3 - TORREVIEJA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-10-27T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-26T18:08:11+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Subasta con varios lotes. Lote 1: Vivienda en planta cuarta, es la tercera en la fachada a calle Mar Báltico, de edificio sin número en calle Dinamarca de Torrevieja, es de tipo-8, distribuida en vestíbulo, estar-comedor-cocina, dormitorio, baño y terraza. Lote 2: Urbana una diecinueve ava parte indivisa, cuya participación se concreta e individualiza en el uso exclusivo de la plaza de garaje número nueve.. Tiene una superficie aproximada de trece metros cincuenta decímetros cuadrados. Lote 3: Urbana.16. En Torrevieja, conjunto residencial PRINCIPE DE ESPAÑA Y FASE B, con fachada a calle Goleta, vivienda tipo siete en planta primera. Es la primera de la izquierda.Está distribuida en varias dependencias, servicios y terraza.",
-    "direccion": "CALLE DINAMARCA 3, PL.4",
-    "provincia": "Alicante/Alacant",
-    "valor_subasta": null,
-    "puja_minima": null,
-    "deposito": null,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-266807&ver=1",
-    "slug": "sub-ja-2026-266807-subasta-con-varios-lotes-lote-1-vivienda-en-planta-cuarta",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-266807-subasta-con-varios-lotes-lote-1-vivienda-en-planta-cuarta?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
     "id": "SUB-JA-2024-229380",
     "organismo": "JUZGADO 1 INSTANCIA 3 - LLEIDA",
     "estado": "Celebrándose",
@@ -7767,23 +7750,6 @@
     "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-RC-2026-3100200104311&ver=1",
     "slug": "sub-rc-2026-3100200104311-casa-en-ctres-esquinas-no-7-tudela",
     "url": "https://subastas.devetty.es/subasta/sub-rc-2026-3100200104311-casa-en-ctres-esquinas-no-7-tudela?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
-  },
-  {
-    "id": "SUB-JA-2026-268759",
-    "organismo": "Sección Civil TI Torrevieja. Plz.n 2 - TORREVIEJA",
-    "estado": "Celebrándose",
-    "fecha_inicio": "2026-11-20T18:00:00+01:00",
-    "fecha_conclusion": "2026-12-26T22:46:21+01:00",
-    "tipo_bien_label": "Vivienda",
-    "descripcion_corta": "Finca registral nº 114.795, inscrita en el Registro de la Propiedad nº 2 de Torrevieja, al tomo 2.787, libro 1.648, folio 13. URBANA.- NÚMERO DOCE.- En Torrevieja, calle San Pascual, número ciento cinco, por donde tiene su entrada, formando parte del edificio denominado \"CARILO\", Vivienda en planta tercera tipo G-H, se accede a ella desde el zaguán común del edificio a través de la escalera y ascensor común del mismo. Tiene una superficie construida de ciento veintitrés metros veintitrés decímetros cuadrados, y útil de ochenta y ocho metros sesenta decímetros cuadrados. Se compone de varias dependencias y servicios, y linda según se entra a la misma: derecha, vuelos de la calle San Pascual, a la que da su fachada; izquierda, patio de luces y escalera común del edificio; fondo, José Dolón Torregrosa; y frente, pasillo de acceso común y vivienda tipo H de esta planta. Anejos: A esta vivienda le corresponde como anejo inseparable el trastero número dos-tres, sito en la planta sótano del edificio, que tiene una superficie ocho metros sesenta y tres decímetros cuadrados, es el segundo de la derecha, según se entra al local de trasteros.",
-    "direccion": "calle san pascual nº 55",
-    "provincia": "Alicante/Alacant",
-    "valor_subasta": 144421.86,
-    "puja_minima": null,
-    "deposito": 7221.09,
-    "url_boe": "https://subastas.boe.es/detalleSubasta.php?idSub=SUB-JA-2026-268759&ver=1",
-    "slug": "sub-ja-2026-268759-finca-registral-no-114795-inscrita-en-el-registro-de-la",
-    "url": "https://subastas.devetty.es/subasta/sub-ja-2026-268759-finca-registral-no-114795-inscrita-en-el-registro-de-la?utm_source=github&utm_medium=dataset&utm_campaign=subastas"
   },
   {
     "id": "SUB-JA-2026-268542",

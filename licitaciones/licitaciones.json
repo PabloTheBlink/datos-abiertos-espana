@@ -4750,6 +4750,25 @@
     "url": "https://licitacionesalerta.es/licitacion/0427-servicios-de-desarrollo-evolutivo-de-las-webs-gestionadas-por-el-tribunal-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "044/26",
+    "titulo": "El objeto del presente expediente es la contratación del servicio gestión de tarjeta restaurante y cheque guardería.",
+    "organo_contratacion": "Dirección General del Instituto Nacional de Ciberseguridad de España, S.A. (INCIBE)",
+    "provincia": [
+      "León"
+    ],
+    "presupuesto_sin_iva": 357828.05,
+    "importe_total_con_iva": 358750.59,
+    "fecha_limite": "2027-01-28",
+    "hora_limite": "14:00:00",
+    "cpvs": [
+      "98300000",
+      "30199770"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IXK7vOi91Ec36J9Lctlsuw%3D%3D",
+    "slug": "04426-el-objeto-del-presente-expediente-es-la-contratacion-del-servicio-gestion-de",
+    "url": "https://licitacionesalerta.es/licitacion/04426-el-objeto-del-presente-expediente-es-la-contratacion-del-servicio-gestion-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "045/2026/SER/DG",
     "titulo": "Servicios de auditoría de las sociedades del Grupo RENFE 2026-2027",
     "organo_contratacion": "Dirección General LogiRail S.A.",
@@ -5008,6 +5027,26 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y0lC5lcu6EI7%2B9FIQYNjeQ%3D%3D",
     "slug": "0526-vigilancia-presencial",
     "url": "https://licitacionesalerta.es/licitacion/0526-vigilancia-presencial?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "05/27",
+    "titulo": "Servicio de mantenimiento integral de la sede en Madrid de la Comisión Nacional del Mercado de Valores",
+    "organo_contratacion": "Comisión Nacional del Mercado de Valores",
+    "provincia": [
+      "Madrid"
+    ],
+    "presupuesto_sin_iva": 588000,
+    "importe_total_con_iva": 711480,
+    "fecha_limite": "2027-02-01",
+    "hora_limite": "14:00:00",
+    "cpvs": [
+      "50700000",
+      "50800000",
+      "50500000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iRgR%2Br5zW%2FkeC9GJQOEBkQ%3D%3D",
+    "slug": "0527-mantenimiento-integral-de-la-sede-en-madrid-de-la-comision-nacional-del-mercado",
+    "url": "https://licitacionesalerta.es/licitacion/0527-mantenimiento-integral-de-la-sede-en-madrid-de-la-comision-nacional-del-mercado?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "053/2026",
@@ -8649,25 +8688,6 @@
     "url": "https://licitacionesalerta.es/licitacion/105581t2026-obras-para-la-reforma-del-sistema-de-aire-acondicionado-del-equipamiento-de-las?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "1057/2026",
-    "titulo": "Suministro de uniformidad y equipos de protección para el personal de las Escuelas Infantiles gestionados por esta Sociedad Municipal, MUVISA.",
-    "organo_contratacion": "Sociedad Municipal de Viviendas y de Servicios de San Cristóbal de La Laguna",
-    "provincia": [
-      "Santa Cruz de Tenerife"
-    ],
-    "presupuesto_sin_iva": 39000,
-    "importe_total_con_iva": 41730,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "18000000",
-      "18100000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ANF%2FdOsJrYAXhk1FZxEyvw%3D%3D",
-    "slug": "10572026-suministro-de-uniformidad-y-equipos-de-proteccion-para-el-personal-de-las",
-    "url": "https://licitacionesalerta.es/licitacion/10572026-suministro-de-uniformidad-y-equipos-de-proteccion-para-el-personal-de-las?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "10575N",
     "titulo": "Contrato de los servicios postales y telegráficos del Ayuntamiento de Castrillón y sus Organismos Autónomos.",
     "organo_contratacion": "Alcaldia del Ayuntamiento de Castrillón",
@@ -8943,8 +8963,8 @@
     ],
     "presupuesto_sin_iva": 48000,
     "importe_total_con_iva": 58080,
-    "fecha_limite": "2026-12-28",
-    "hora_limite": "12:00:00",
+    "fecha_limite": "2027-01-15",
+    "hora_limite": "23:59:00",
     "cpvs": [
       "79000000",
       "79200000",
@@ -9727,6 +9747,37 @@
     "url": "https://licitacionesalerta.es/licitacion/109202026-coordinacion-de-seguridad-y-salud-remodelacion-plaza-del-carmen?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "10936_2026 SUM MATER.OBRAS PFEA26",
+    "titulo": "Contrato suministro material de obra para la ejecución de los Proyectos obras PFEA 2026",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Rute",
+    "provincia": [
+      "Córdoba"
+    ],
+    "presupuesto_sin_iva": 233817.95,
+    "importe_total_con_iva": 282919.72,
+    "fecha_limite": "2027-01-25",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "44100000",
+      "44114000",
+      "44115210",
+      "45500000",
+      "45330000",
+      "34990000",
+      "09310000",
+      "45310000",
+      "18100000",
+      "34928500",
+      "34928510",
+      "45315600",
+      "45315300",
+      "34928530"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iJUBtYVH12mFQ%2FlhRK79lA%3D%3D",
+    "slug": "10936-2026-sum-materobras-pfea26-contrato-suministro-material-de-obra-para-la-ejecucion-de-los-proyectos-obras",
+    "url": "https://licitacionesalerta.es/licitacion/10936-2026-sum-materobras-pfea26-contrato-suministro-material-de-obra-para-la-ejecucion-de-los-proyectos-obras?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "1094/2026",
     "titulo": "Procedimiento abierto subministro estors Ceip",
     "organo_contratacion": "Alcaldía del Ajuntament de Llutxent",
@@ -9781,6 +9832,24 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4DZ3KZnnItweC9GJQOEBkQ%3D%3D",
     "slug": "10982026-adaptacion-y-mejoras-en-edificio-municipal-guarderia-plan-inversion-cadiz",
     "url": "https://licitacionesalerta.es/licitacion/10982026-adaptacion-y-mejoras-en-edificio-municipal-guarderia-plan-inversion-cadiz?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "1099/2026",
+    "titulo": "Reforma y ampliación de consultorio médico local de Valdeluz",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Yebes",
+    "provincia": [
+      "Guadalajara"
+    ],
+    "presupuesto_sin_iva": 582413,
+    "importe_total_con_iva": 704719.73,
+    "fecha_limite": "2027-01-25",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "45215100"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2M8oiyrOiXVLAIVZdUs8KA%3D%3D",
+    "slug": "10992026-reforma-y-ampliacion-de-consultorio-medico-local-de-valdeluz",
+    "url": "https://licitacionesalerta.es/licitacion/10992026-reforma-y-ampliacion-de-consultorio-medico-local-de-valdeluz?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "10/RGCP/26-27/2026/O/051",
@@ -14905,6 +14974,31 @@
     "url": "https://licitacionesalerta.es/licitacion/12542025-ejecucion-del-proyecto-denominado-acondicionamiento-y-pavimentacion-de-la-pista?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "1255/2025",
+    "titulo": "Contrato de servicios - GestiOn punto limpio La Muela",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de La Muela",
+    "provincia": [
+      "Zaragoza"
+    ],
+    "presupuesto_sin_iva": 149440.3,
+    "importe_total_con_iva": 164384.33,
+    "fecha_limite": "2027-01-26",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "90500000",
+      "90511400",
+      "90513000",
+      "90512000",
+      "90511300",
+      "90511000",
+      "90511100",
+      "90511200"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CBBgeVYIdbi8ebB%2FXTwy0A%3D%3D",
+    "slug": "12552025-servicios-gestion-punto-limpio-la-muela",
+    "url": "https://licitacionesalerta.es/licitacion/12552025-servicios-gestion-punto-limpio-la-muela?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "1257/2026",
     "titulo": "Asistencia técnica para la redacción del proyecto de estabilización de talud en roca, dirección facultativa de las obras y coordinación de seguridad y salud",
     "organo_contratacion": "Alcaldía del Ayuntamiento de Cogollos de la Vega",
@@ -15430,6 +15524,26 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5v2uy0MIjdJt5r0ngvMetA%3D%3D",
     "slug": "128342026-servicio-de-desinsectacion-desinfeccion-y-desratizacion-en-los-edificios",
     "url": "https://licitacionesalerta.es/licitacion/128342026-servicio-de-desinsectacion-desinfeccion-y-desratizacion-en-los-edificios?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "12857/2026",
+    "titulo": "obras de nuevo solado y reparación de la estructura del sótano de las plazas de la Cabalgata y de Los Reyes Magos (C-2026/063)",
+    "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Alcalá de Guadaíra",
+    "provincia": [
+      "Sevilla"
+    ],
+    "presupuesto_sin_iva": 553395.82,
+    "importe_total_con_iva": 669608.94,
+    "fecha_limite": "2027-01-22",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "45233262",
+      "45233252",
+      "45223500"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iM8bsB6X4wEadbH3CysQuQ%3D%3D",
+    "slug": "128572026-obras-de-nuevo-solado-y-reparacion-de-la-estructura-del-sotano-de-las-plazas-de",
+    "url": "https://licitacionesalerta.es/licitacion/128572026-obras-de-nuevo-solado-y-reparacion-de-la-estructura-del-sotano-de-las-plazas-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "12859/2026",
@@ -23745,6 +23859,25 @@
     "url": "https://licitacionesalerta.es/licitacion/1652918w-obras-construccion-de-136-nichos-de-enterramiento-en-el-cementerio-municipal-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "1653085C",
+    "titulo": "Obras de derribo de los edificios secundarios del conjunto edificado \"Casa Grande\" de Bonete",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Bonete",
+    "provincia": [
+      "Albacete"
+    ],
+    "presupuesto_sin_iva": 101657.3,
+    "importe_total_con_iva": 123005.33,
+    "fecha_limite": "2027-01-18",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "45111100",
+      "45262660"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3AdV%2BmRGdnuExvMJXBMHHQ%3D%3D",
+    "slug": "1653085c-obras-de-derribo-de-los-edificios-secundarios-del-conjunto-edificado-casa",
+    "url": "https://licitacionesalerta.es/licitacion/1653085c-obras-de-derribo-de-los-edificios-secundarios-del-conjunto-edificado-casa?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "1653333X",
     "titulo": "EXP 100-2026. Contrato para el suministro de material de pintura para el Programa de Apoyo activo al Empleo en Castilla-La Mancha convocatoria 2026 (Orden 46/2026 de 7 de abril de 2026 de la Consejería de Economía, Empresas y Empleo de la JCCM).",
     "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Albacete",
@@ -24434,6 +24567,24 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6ozYDkdWN1hQFSeKCRun4Q%3D%3D",
     "slug": "1682027-cesda-suministro-de-licencias-para-la-ampliacion-de-la-plataforma-corporativa-de",
     "url": "https://licitacionesalerta.es/licitacion/1682027-cesda-suministro-de-licencias-para-la-ampliacion-de-la-plataforma-corporativa-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "16822/2026",
+    "titulo": "Obras de Plan de Mejora y Asfaltado de vías urbanas, Expediente S-17/2026.",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Cartaya",
+    "provincia": [
+      "Huelva"
+    ],
+    "presupuesto_sin_iva": 413218.14,
+    "importe_total_con_iva": 499993.95,
+    "fecha_limite": "2027-01-15",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "45233223"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FAopgyZ%2F4jWGCFcHcNGIlQ%3D%3D",
+    "slug": "168222026-obras-de-plan-de-mejora-y-asfaltado-de-vias-urbanas-expediente-s-172026",
+    "url": "https://licitacionesalerta.es/licitacion/168222026-obras-de-plan-de-mejora-y-asfaltado-de-vias-urbanas-expediente-s-172026?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "1683324A",
@@ -28946,6 +29097,25 @@
     "url": "https://licitacionesalerta.es/licitacion/19362026-aprovechamiento-forestal-pastos-por-subasta-el-monte-lote-2-anualidades-2027-y?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "1937987Z",
+    "titulo": "La contratación del servicio de limpieza de las dependencias municipales del Ayuntamiento de Barbastro.",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Barbastro",
+    "provincia": [
+      "Huesca"
+    ],
+    "presupuesto_sin_iva": 1180937.66,
+    "importe_total_con_iva": 1428934.57,
+    "fecha_limite": "2027-01-28",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "90911200",
+      "90911300"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bSxT8cKpTQsIYE3ZiZ%2BxmQ%3D%3D",
+    "slug": "1937987z-la-contratacion-del-servicio-de-limpieza-de-las-dependencias-municipales-del",
+    "url": "https://licitacionesalerta.es/licitacion/1937987z-la-contratacion-del-servicio-de-limpieza-de-las-dependencias-municipales-del?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "1941/2026",
     "titulo": "Contratación mediante renting de 1 camión grúa con caja abierta para la prestación de los servicios de mantenimiento en el termino municipal de El Ejido.",
     "organo_contratacion": "Consejo de Administración de Desarrollo Urbanístico de El Ejido, S.L.",
@@ -29531,6 +29701,22 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R9MNiySRbuSAAM7L03kM8A%3D%3D",
     "slug": "199372026-obras-denominadas-suministro-e-instalacion-de-pantalan-flotante-en-la-playa-de",
     "url": "https://licitacionesalerta.es/licitacion/199372026-obras-denominadas-suministro-e-instalacion-de-pantalan-flotante-en-la-playa-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "1997/2026",
+    "titulo": "Concesión demanial de la cantina de las instalaciones del Polideportivo Municipal de Pliego",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Pliego",
+    "provincia": [
+      "Murcia"
+    ],
+    "presupuesto_sin_iva": 557.99,
+    "importe_total_con_iva": 557.99,
+    "fecha_limite": "2027-01-25",
+    "hora_limite": "23:59:00",
+    "cpvs": [],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2F1pqQkF8%2FvaopEMYCmrbmw%3D%3D",
+    "slug": "19972026-concesion-demanial-de-la-cantina-de-las-instalaciones-del-polideportivo",
+    "url": "https://licitacionesalerta.es/licitacion/19972026-concesion-demanial-de-la-cantina-de-las-instalaciones-del-polideportivo?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "1998/2026",
@@ -84293,25 +84479,6 @@
     "url": "https://licitacionesalerta.es/licitacion/2026asu000267-suministro-con-instalacion-de-aire-acondicionado-en-el-centro-civico-blas?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "2026/ASU/000982",
-    "titulo": "Suministro, en régimen de arrendamiento con opción final de compra, de equipamiento informático y sus accesorios, para el personal de la Agencia Tributaria de Sevilla (ATSE)",
-    "organo_contratacion": "Consejo Rector de la Agencia Tributaria de Sevilla",
-    "provincia": [
-      "Sevilla"
-    ],
-    "presupuesto_sin_iva": 402048,
-    "importe_total_con_iva": 486478.08,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "30213300",
-      "30213000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=W2Y4jvMxt%2Bx6nTs9LZ9RhQ%3D%3D",
-    "slug": "2026asu000982-suministro-en-regimen-de-arrendamiento-con-opcion-final-de-compra-de",
-    "url": "https://licitacionesalerta.es/licitacion/2026asu000982-suministro-en-regimen-de-arrendamiento-con-opcion-final-de-compra-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "2026/ASU/001205",
     "titulo": "Reposición tematizada de juegos infantiles existentes en la ciudad de Sevilla",
     "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Sevilla",
@@ -93633,6 +93800,24 @@
     "url": "https://licitacionesalerta.es/licitacion/2026etsae022600012726e-desbroce-de-masa-forestal-y-poda-de-arboles-en-base-cerro-muriano-y-finca-las?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "2026/ETSAE0275/00001248E",
+    "titulo": "Revisión cuadros Eléctricos de baja y media tensión BAD TTE Ruiz (TA 2027)",
+    "organo_contratacion": "Sección de Asuntos Económicos de la Comandancia General de Ceuta",
+    "provincia": [
+      "Ceuta"
+    ],
+    "presupuesto_sin_iva": 21348.4,
+    "importe_total_con_iva": 22000,
+    "fecha_limite": "2027-01-12",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "50710000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ztJVUeUJ%2Bs28ebB%2FXTwy0A%3D%3D",
+    "slug": "2026etsae027500001248e-revision-cuadros-electricos-de-baja-y-media-tension-bad-tte-ruiz-ta-2027",
+    "url": "https://licitacionesalerta.es/licitacion/2026etsae027500001248e-revision-cuadros-electricos-de-baja-y-media-tension-bad-tte-ruiz-ta-2027?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "2026/ETSAE0327/00002036E",
     "titulo": "Adquisición de productos farmacéuticos y material sanitario para la atención al personal y botiquines con derechos en base jaime I",
     "organo_contratacion": "Jefatura de Intendencia de Asuntos Económicos Este",
@@ -97565,24 +97750,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nTVP3Fwko9j10HRJw8TEnQ%3D%3D",
     "slug": "2026etsae092100002294e-acuerdo-marco-campamentos-juveniles-personal-del-ejercito-tierra-ano-2027",
     "url": "https://licitacionesalerta.es/licitacion/2026etsae092100002294e-acuerdo-marco-campamentos-juveniles-personal-del-ejercito-tierra-ano-2027?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "2026/ETSAE0921/00002573E",
-    "titulo": "Servicio integral para la explotación de la tienda y servicios de taquilla y audioguías del Museo del Ejercito.",
-    "organo_contratacion": "Dirección de Asuntos Económicos del Ejército",
-    "provincia": [
-      "Toledo"
-    ],
-    "presupuesto_sin_iva": 0,
-    "importe_total_con_iva": 0,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "10:00:00",
-    "cpvs": [
-      "92521000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FjowzZFd9gMl5NjlNci%2BtA%3D%3D",
-    "slug": "2026etsae092100002573e-servicio-integral-para-la-explotacion-de-la-tienda-y-servicios-de-taquilla-y",
-    "url": "https://licitacionesalerta.es/licitacion/2026etsae092100002573e-servicio-integral-para-la-explotacion-de-la-tienda-y-servicios-de-taquilla-y?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "2026/ETSAE0921/00002577E",
@@ -104316,24 +104483,6 @@
     "url": "https://licitacionesalerta.es/licitacion/204097-sistema-dinamico-de-adquisicion-de-suministro-de-material-variado-para-el?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "204/2026",
-    "titulo": "El objeto del contrato será servicio especializado de diseño y fabricación de embalajes, embalaje, manipulación, transporte internacional, entrega en sede expositiva, desembalaje, reembalaje y posterior devolución de las obras y materiales integrantes de la exposición «Irene Kopelman. The Bridge», organizada y producida por TEA Tenerife Espacio de las Artes.",
-    "organo_contratacion": "Gerencia de TEA Tenerife Espacio de las Artes",
-    "provincia": [
-      "Santa Cruz de Tenerife"
-    ],
-    "presupuesto_sin_iva": 110000,
-    "importe_total_con_iva": 117700,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "15:00:00",
-    "cpvs": [
-      "60000000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8gV1mGlqlE67JOCXkOhcDg%3D%3D",
-    "slug": "2042026-el-objeto-del-contrato-sera-servicio-especializado-de-diseno-y-fabricacion-de",
-    "url": "https://licitacionesalerta.es/licitacion/2042026-el-objeto-del-contrato-sera-servicio-especializado-de-diseno-y-fabricacion-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "2043_SDA_SE_0424",
     "titulo": "Sistema dinámico de adquisición para el servicio de formación no planificada",
     "organo_contratacion": "Consejo de Administración de EMAYA, Empresa Municipal d'Aigües i Clavegueram, S.A.",
@@ -107564,6 +107713,22 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ua1O71%2FK2lHLIx6q1oPaMg%3D%3D",
     "slug": "222026-adquisicion-de-vehiculo-de-recogida-de-residuos-solidos-urbanos-destinados-a-la",
     "url": "https://licitacionesalerta.es/licitacion/222026-adquisicion-de-vehiculo-de-recogida-de-residuos-solidos-urbanos-destinados-a-la?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "22/2026",
+    "titulo": "Ampliación del Cementerio Municipal de Zarzosa de Riopisuerga",
+    "organo_contratacion": "Pleno del Ayuntamiento de Zarzosa de Río Pisuerga",
+    "provincia": null,
+    "presupuesto_sin_iva": 72734.85,
+    "importe_total_con_iva": 88009.17,
+    "fecha_limite": "2027-01-13",
+    "hora_limite": "08:00:59",
+    "cpvs": [
+      "45000000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y8N%2BUBTazARQFSeKCRun4Q%3D%3D",
+    "slug": "222026-ampliacion-del-cementerio-municipal-de-zarzosa-de-riopisuerga",
+    "url": "https://licitacionesalerta.es/licitacion/222026-ampliacion-del-cementerio-municipal-de-zarzosa-de-riopisuerga?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "22/2026",
@@ -120478,6 +120643,25 @@
     "url": "https://licitacionesalerta.es/licitacion/2672026-gestion-de-la-vivienda-tutelada-municipal-de-torija?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "2679/2026",
+    "titulo": "Contrato de obras de asfaltado de la Avenida Doctor Rodríguez de la Fuente en Briviesca (Burgos)",
+    "organo_contratacion": "Alcaldía del Ayuntamiento de Briviesca",
+    "provincia": [
+      "Burgos"
+    ],
+    "presupuesto_sin_iva": 134870.46,
+    "importe_total_con_iva": 163193.26,
+    "fecha_limite": "2027-01-14",
+    "hora_limite": "14:00:00",
+    "cpvs": [
+      "45000000",
+      "45233222"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Vguj4EwOvhmqb7rCcv76BA%3D%3D",
+    "slug": "26792026-asfaltado-de-la-avenida-doctor-rodriguez-de-la-fuente-en-briviesca-burgos",
+    "url": "https://licitacionesalerta.es/licitacion/26792026-asfaltado-de-la-avenida-doctor-rodriguez-de-la-fuente-en-briviesca-burgos?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "26810107700",
     "titulo": "Servicio para la realización de una prueba de aptitud médica a los aspirantes de los procesos selectivos para ingreso en los distintos cuerpos de vigilancia aduanera.",
     "organo_contratacion": "Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria",
@@ -123122,24 +123306,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YN4xUcKEwYTkY6rls5tG9A%3D%3D",
     "slug": "283942026-sistema-dinamico-de-adquisicion-para-la-adjudicacion-de-contratos",
     "url": "https://licitacionesalerta.es/licitacion/283942026-sistema-dinamico-de-adquisicion-para-la-adjudicacion-de-contratos?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "2841/2026",
-    "titulo": "Aprofitament forestal apícola del terreny d’utilitat pública núm. 86 (V086), denominat “Ombria Font Miralles” (“UMBRÍA FTE. MIRALLES”, segons el Catàleg i l’anunci oficial).",
-    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Genovés",
-    "provincia": [
-      "Valencia"
-    ],
-    "presupuesto_sin_iva": 4160,
-    "importe_total_con_iva": 4160,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "03000000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=e1ZuRtT4eI9PpzdqOdhuWg%3D%3D",
-    "slug": "28412026-aprofitament-forestal-apicola-del-terreny-dutilitat-publica-num-86-v086",
-    "url": "https://licitacionesalerta.es/licitacion/28412026-aprofitament-forestal-apicola-del-terreny-dutilitat-publica-num-86-v086?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "2842/2026",
@@ -128701,6 +128867,25 @@
     "url": "https://licitacionesalerta.es/licitacion/32026juve-cb2-bailes-regionales-y-de-salon?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "321/2026",
+    "titulo": "Plan cerámico Regeneración Urbana-CRU IX. Obras \"La Bassa de Dalt\"",
+    "organo_contratacion": "Pleno del Ayuntamiento de Argelita",
+    "provincia": [
+      "Castellón"
+    ],
+    "presupuesto_sin_iva": 247933.88,
+    "importe_total_con_iva": 300000,
+    "fecha_limite": "2027-01-15",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "45200000",
+      "45000000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HkqpHr93v%2B%2FI8aL3PRS10Q%3D%3D",
+    "slug": "3212026-plan-ceramico-regeneracion-urbana-cru-ix-obras-la-bassa-de-dalt",
+    "url": "https://licitacionesalerta.es/licitacion/3212026-plan-ceramico-regeneracion-urbana-cru-ix-obras-la-bassa-de-dalt?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "32/2026",
     "titulo": "Contrato administrativo de Servicios de redacción del proyecto básico y de ejecución y dirección facultativa de las obras del nuevo parque central de bomberos de Córdoba en la parcela situada en la avenida de Menéndez Pidal, paraje Alameda del Obispo, parcela 91 del polígono 109 (subparcela A).",
     "organo_contratacion": "Presidencia del Consejo Rector de la Gerencia Municipal de Urbanismo del Ayuntamiento de Córdoba",
@@ -131190,25 +131375,6 @@
     "url": "https://licitacionesalerta.es/licitacion/33812026-servicio-de-representacion-y-defensa-juridica-po-1752026-tribunal-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "3387/2026",
-    "titulo": "Redacción del Proyecto Básico y de Ejecución para la Reforma y Ampliación del Centro de Salud de Chella",
-    "organo_contratacion": "Alcaldía del Ayuntamiento de Chella",
-    "provincia": [
-      "Valencia"
-    ],
-    "presupuesto_sin_iva": 20661.16,
-    "importe_total_con_iva": 25000,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "71240000",
-      "71221000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mB3s7wnncRN%2BF6L2uCfUWg%3D%3D",
-    "slug": "33872026-redaccion-del-proyecto-basico-y-de-ejecucion-para-la-reforma-y-ampliacion-del",
-    "url": "https://licitacionesalerta.es/licitacion/33872026-redaccion-del-proyecto-basico-y-de-ejecucion-para-la-reforma-y-ampliacion-del?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "339/2026",
     "titulo": "Constituye el objeto de este contrato cubrir las necesidades del Ayuntamiento con respecto a los requerimientos de la infraestructura de servidores y almacenamiento del CPD.",
     "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Santander",
@@ -133689,25 +133855,6 @@
     "url": "https://licitacionesalerta.es/licitacion/3762026-adecuacion-de-espacio-peatonal-parque-dona-engracia?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "3764/2026-2",
-    "titulo": "Contrato de servicio de asistencia técnica para el apoyo en la gestión, seguimiento y justificación de las subvenciones anticipadas",
-    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Torredonjimeno",
-    "provincia": [
-      "Jaén"
-    ],
-    "presupuesto_sin_iva": 8793.39,
-    "importe_total_con_iva": 10640,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "18:00:00",
-    "cpvs": [
-      "79411000",
-      "75130000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yxv7qx3sgpKS81gZFETWmA%3D%3D",
-    "slug": "37642026-2-asistencia-tecnica-para-el-apoyo-en-la-gestion-seguimiento-y-justificacion-de",
-    "url": "https://licitacionesalerta.es/licitacion/37642026-2-asistencia-tecnica-para-el-apoyo-en-la-gestion-seguimiento-y-justificacion-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "37.80 2026/00137",
     "titulo": "Servicio de prevención ajeno de riesgos laborales: actividades preventivas y vigilancia de la salud de los trabajadores del CRMF de Salamanca.",
     "organo_contratacion": "Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Salamanca",
@@ -134248,6 +134395,26 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p7r4B5nBNxQS7pcxhTeWOg%3D%3D",
     "slug": "382026-servicio-de-renovacion-licencia-breep-de-ms-dynamics-nav-de-la-autoridad",
     "url": "https://licitacionesalerta.es/licitacion/382026-servicio-de-renovacion-licencia-breep-de-ms-dynamics-nav-de-la-autoridad?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "38/26",
+    "titulo": "Suministros, montaje y reparación de neumáticos de la flota de la EMT-Palma.",
+    "organo_contratacion": "Consejo de Administración de la Empresa Municipal de Transports Urbans de Palma, S.A",
+    "provincia": [
+      "Baleares"
+    ],
+    "presupuesto_sin_iva": 418947.16,
+    "importe_total_con_iva": 506926.06,
+    "fecha_limite": "2027-01-22",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "34351100",
+      "50116500",
+      "34352200"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qRMa8ekhVUNLAIVZdUs8KA%3D%3D",
+    "slug": "3826-suministros-montaje-y-reparacion-de-neumaticos-de-la-flota-de-la-emt-palma",
+    "url": "https://licitacionesalerta.es/licitacion/3826-suministros-montaje-y-reparacion-de-neumaticos-de-la-flota-de-la-emt-palma?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "3827/2026",
@@ -135083,6 +135250,24 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9jC8HNzksiYl5NjlNci%2BtA%3D%3D",
     "slug": "4-tur-26-concesiones-demaniales-para-la-explotacion-a-traves-de-terceros-de-los",
     "url": "https://licitacionesalerta.es/licitacion/4-tur-26-concesiones-demaniales-para-la-explotacion-a-traves-de-terceros-de-los?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "40011/2026",
+    "titulo": "Servicio de limpieza de edificios municipales. Dos lotes.",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento Las Rozas",
+    "provincia": [
+      "Madrid"
+    ],
+    "presupuesto_sin_iva": 7212595.25,
+    "importe_total_con_iva": 8727240.25,
+    "fecha_limite": "2027-01-25",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "90911200"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ca4nL5ZZJzzpxJFXpLZ%2B2A%3D%3D",
+    "slug": "400112026-limpieza-de-edificios-municipales-dos-lotes",
+    "url": "https://licitacionesalerta.es/licitacion/400112026-limpieza-de-edificios-municipales-dos-lotes?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "4001/2023 PRÓRROGA EXTRAORDINARIA",
@@ -136928,10 +137113,10 @@
       "90911200",
       "71356300",
       "71731000",
-      "90911300",
       "90919200",
       "90919300",
-      "71356200"
+      "71356200",
+      "90911300"
     ],
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yLVO3yUaF3zECtSnloz%2BZQ%3D%3D",
     "slug": "43020267-limpieza-y-su-control-de-calidad-por-lotes-en-los-edificios-pertenecientes-al",
@@ -137370,24 +137555,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PjdKjqe61wMZDGvgaZEVxQ%3D%3D",
     "slug": "4382026-limpieza-para-los-locales-ocupados-por-las-inspecciones-provinciales-de-trabajo",
     "url": "https://licitacionesalerta.es/licitacion/4382026-limpieza-para-los-locales-ocupados-por-las-inspecciones-provinciales-de-trabajo?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "439/2026",
-    "titulo": "Adquisición de vehículo 4x4 para prevención de catástrofes naturales",
-    "organo_contratacion": "Alcaldia del Ayuntamiento de Bellus",
-    "provincia": [
-      "Valencia"
-    ],
-    "presupuesto_sin_iva": 33057.85,
-    "importe_total_con_iva": 40000,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "34100000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4Dq4rni6myY2wEhQbcAqug%3D%3D",
-    "slug": "4392026-adquisicion-de-vehiculo-4x4-para-prevencion-de-catastrofes-naturales",
-    "url": "https://licitacionesalerta.es/licitacion/4392026-adquisicion-de-vehiculo-4x4-para-prevencion-de-catastrofes-naturales?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "4395/2026-2",
@@ -154360,24 +154527,6 @@
   },
   {
     "expediente_id": "76/2026",
-    "titulo": "El arrendamiento por este Ayuntamiento del siguiente bien calificado como patrimonial",
-    "organo_contratacion": "Alcaldía del Ayuntamiento de Cachorrilla",
-    "provincia": [
-      "Cáceres"
-    ],
-    "presupuesto_sin_iva": 605,
-    "importe_total_con_iva": 605,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "70130000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4OeC34kyO7rjHF5qKI4aaw%3D%3D",
-    "slug": "762026-el-arrendamiento-por-este-ayuntamiento-del-siguiente-bien-calificado-como",
-    "url": "https://licitacionesalerta.es/licitacion/762026-el-arrendamiento-por-este-ayuntamiento-del-siguiente-bien-calificado-como?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "76/2026",
     "titulo": "Obra para la rehabilitación de la fachada del edificio BP Calle número 60, nº 19 Polígono de la Zona Franca de Barcelona.",
     "organo_contratacion": "Consorcio de la Zona Franca de Barcelona",
     "provincia": [
@@ -154991,8 +155140,8 @@
     "hora_limite": "23:59:00",
     "cpvs": [
       "71410000",
-      "71400000",
-      "71240000"
+      "71240000",
+      "71400000"
     ],
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S%2B9n3SGFriw2wEhQbcAqug%3D%3D",
     "slug": "77912026-redaccion-de-los-instrumentos-de-ordenacion-urbanistica-general-plan-general-de",
@@ -156304,6 +156453,30 @@
     "url": "https://licitacionesalerta.es/licitacion/81760f-servicio-madrugadores-y-servicio-de-apoyo-al-centro-de-dia-de-menores-del?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "8191/2026",
+    "titulo": "Desarrollo, implantación y garantía, con suministro de software y hardware necesario para el proyecto denominado Tarjeta Ciudadana Inteligente del Área Urbana Funcional de la Mesa de Ocaña",
+    "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Ocaña",
+    "provincia": [
+      "Toledo"
+    ],
+    "presupuesto_sin_iva": 142980,
+    "importe_total_con_iva": 173006,
+    "fecha_limite": "2027-01-28",
+    "hora_limite": "14:00:00",
+    "cpvs": [
+      "30200000",
+      "30211300",
+      "72268000",
+      "48800000",
+      "72211000",
+      "72200000",
+      "48000000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PGXI28ngn%2BjECtSnloz%2BZQ%3D%3D",
+    "slug": "81912026-desarrollo-implantacion-y-garantia-con-suministro-de-software-y-hardware",
+    "url": "https://licitacionesalerta.es/licitacion/81912026-desarrollo-implantacion-y-garantia-con-suministro-de-software-y-hardware?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "820/2026",
     "titulo": "Conexion peonil entre el centro urban e os enclaves turisticos de pedras de miudas (con recuperacion do camiño real)",
     "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Catoira",
@@ -157308,6 +157481,27 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0j0ZWzR%2BYLV6nTs9LZ9RhQ%3D%3D",
     "slug": "85962026-suministro-de-energia-electrica-con-garantia-de-origen-100-por-100-renovable",
     "url": "https://licitacionesalerta.es/licitacion/85962026-suministro-de-energia-electrica-con-garantia-de-origen-100-por-100-renovable?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "8599/2026",
+    "titulo": "Servicios de asistencia técnica para la operativización, despliegue y mantenimiento de SecurvigIA en 17 parques empresariales adicionales (C-2026/064)",
+    "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Alcalá de Guadaíra",
+    "provincia": [
+      "Sevilla"
+    ],
+    "presupuesto_sin_iva": 169377.2,
+    "importe_total_con_iva": 204946.41,
+    "fecha_limite": "2027-01-22",
+    "hora_limite": "23:59:00",
+    "cpvs": [
+      "72000000",
+      "72600000",
+      "72540000",
+      "72500000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=feBCsMp1trvua%2Fi14w%2FPLA%3D%3D",
+    "slug": "85992026-asistencia-tecnica-para-la-operativizacion-despliegue-y-mantenimiento-de",
+    "url": "https://licitacionesalerta.es/licitacion/85992026-asistencia-tecnica-para-la-operativizacion-despliegue-y-mantenimiento-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "859932A/PRORROGA LOTE 1",
@@ -167243,24 +167437,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7z2KFUyrM%2FmGCFcHcNGIlQ%3D%3D",
     "slug": "as-272026-obras-de-instalaciones-de-gases-para-los-laboratorios-de-la-facultad-de-ciencias",
     "url": "https://licitacionesalerta.es/licitacion/as-272026-obras-de-instalaciones-de-gases-para-los-laboratorios-de-la-facultad-de-ciencias?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "AS 36/2026",
-    "titulo": "Servicio de seguimiento y análisis de medios y noticias y elaboración del resumen de prensa de la UNED.",
-    "organo_contratacion": "Rectorado de la Universidad Nacional de Educación a Distancia",
-    "provincia": [
-      "Madrid"
-    ],
-    "presupuesto_sin_iva": 24793.39,
-    "importe_total_con_iva": 30000,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "72330000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dx%2FugnhTb0vCfVQHDepjGQ%3D%3D",
-    "slug": "as-362026-servicio-de-seguimiento-y-analisis-de-medios-y-noticias-y-elaboracion-del",
-    "url": "https://licitacionesalerta.es/licitacion/as-362026-servicio-de-seguimiento-y-analisis-de-medios-y-noticias-y-elaboracion-del?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "AS_juco_GCPHE_26",
@@ -180173,6 +180349,24 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uLAIz3YHE9FQFSeKCRun4Q%3D%3D",
     "slug": "c1737-servicio-de-visitas-guiadas-a-las-pinturas-rupestres-de-la-sarga-en-el-termino",
     "url": "https://licitacionesalerta.es/licitacion/c1737-servicio-de-visitas-guiadas-a-las-pinturas-rupestres-de-la-sarga-en-el-termino?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "C190/25G10618/2025",
+    "titulo": "Suministro de gas natural para los inmuebles e instalaciones municipales",
+    "organo_contratacion": "Junta de Gobierno del Ayuntamiento de Borriana",
+    "provincia": [
+      "Castellón"
+    ],
+    "presupuesto_sin_iva": 99173.55,
+    "importe_total_con_iva": 120000,
+    "fecha_limite": null,
+    "hora_limite": null,
+    "cpvs": [
+      "09123000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6F5TfX%2Fx6g6TylGzYmBF9Q%3D%3D",
+    "slug": "c19025g106182025-suministro-de-gas-natural-para-los-inmuebles-e-instalaciones-municipales",
+    "url": "https://licitacionesalerta.es/licitacion/c19025g106182025-suministro-de-gas-natural-para-los-inmuebles-e-instalaciones-municipales?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "C2026-00062",
@@ -223749,6 +223943,24 @@
     "url": "https://licitacionesalerta.es/licitacion/cprorr2027ivam00002l02-primera-prorroga-del-contrato-de-servicio-de-gestion-de-nominas-y-asesoria?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "CPROY2601",
+    "titulo": "Concurso de proyectos con intervención del jurado para la ejecución y escalado de pilotos de innovación en el Puerto de Sevilla",
+    "organo_contratacion": "Autoridad Portuaria de Sevilla",
+    "provincia": [
+      "Sevilla"
+    ],
+    "presupuesto_sin_iva": 500000,
+    "importe_total_con_iva": 605000,
+    "fecha_limite": "2027-01-25",
+    "hora_limite": "13:00:00",
+    "cpvs": [
+      "72200000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ncztsO18NXEadbH3CysQuQ%3D%3D",
+    "slug": "cproy2601-concurso-de-proyectos-con-intervencion-del-jurado-para-la-ejecucion-y-escalado",
+    "url": "https://licitacionesalerta.es/licitacion/cproy2601-concurso-de-proyectos-con-intervencion-del-jurado-para-la-ejecucion-y-escalado?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "CROSSRURAL/02/26",
     "titulo": "Contratación de un controlador de primer nivel (auditor externo) para el proyecto 0441_CROSSRURAL_HUB_EUROACE_4_E aprobado en la 6º convocatoria del Programa de Cooperación Transfronteriza INTERREG VI-A España-Portugal (POCTEP) 2021-2027.",
     "organo_contratacion": "Presidencia de Red Extremeña de Desarrollo Rural (REDEX)",
@@ -227981,22 +228193,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uNMgS%2F0hBIMkJPJS%2BPS9vg%3D%3D",
     "slug": "csmto-642026-suministro-instalacion-y-adecuacion-de-los-equipos-de-bombeo-presion-y-control",
     "url": "https://licitacionesalerta.es/licitacion/csmto-642026-suministro-instalacion-y-adecuacion-de-los-equipos-de-bombeo-presion-y-control?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "CSMZEC_2026",
-    "titulo": "Seguro médico colectivo para el personal del Consorcio de la Zona Especial Canaria",
-    "organo_contratacion": "Consejo Rector del Consorcio de la Zona Especial Canaria",
-    "provincia": null,
-    "presupuesto_sin_iva": 89550,
-    "importe_total_con_iva": 89550,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "66512220"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T%2FbQuVlFN%2F7%2Fa9DgO%2BoYKQ%3D%3D",
-    "slug": "csmzec-2026-seguro-medico-colectivo-para-el-personal-del-consorcio-de-la-zona-especial",
-    "url": "https://licitacionesalerta.es/licitacion/csmzec-2026-seguro-medico-colectivo-para-el-personal-del-consorcio-de-la-zona-especial?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "CSU/2026/34",
@@ -237679,6 +237875,24 @@
     "url": "https://licitacionesalerta.es/licitacion/expediente-5752026-el-presente-contrato-de-servicios-tiene-como-objeto-la-prestacion-del-servicio?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
+    "expediente_id": "EXPO_2026_4 (AO-SV-1455/26)",
+    "titulo": "Limpieza de los Edificios Propiedad de Expo Zaragoza Empresarial",
+    "organo_contratacion": "Expo Zaragoza Empresarial, S.A.",
+    "provincia": [
+      "Zaragoza"
+    ],
+    "presupuesto_sin_iva": 1074159,
+    "importe_total_con_iva": 1299732.39,
+    "fecha_limite": null,
+    "hora_limite": null,
+    "cpvs": [
+      "90911200"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GdzUAiUeKaKcTfjQf3USOg%3D%3D",
+    "slug": "expo-2026-4-ao-sv-145526-limpieza-de-los-edificios-propiedad-de-expo-zaragoza-empresarial",
+    "url": "https://licitacionesalerta.es/licitacion/expo-2026-4-ao-sv-145526-limpieza-de-los-edificios-propiedad-de-expo-zaragoza-empresarial?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
     "expediente_id": "EXPO-2027-00002",
     "titulo": "Modificaciones y mejoras instalaciones PCI Acuario Fluvial",
     "organo_contratacion": "Expo Zaragoza Empresarial, S.A.",
@@ -237831,8 +238045,8 @@
     "cpvs": [
       "79710000",
       "50324100",
-      "50341100",
-      "50324200"
+      "50324200",
+      "50341100"
     ],
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p5Jj6YRrj09VYjgxA4nMUw%3D%3D",
     "slug": "f-0011-26f-ab-vigilancia-y-seguridad-privada-y-el-mantenimiento-de-los-sistemas-de-seguridad",
@@ -238368,6 +238582,25 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6XGYr581sIP%2Fa9DgO%2BoYKQ%3D%3D",
     "slug": "fb-292026-el-objeto-del-contrato-es-el-servicio-integral-de-consultoria-y-de-auditoria",
     "url": "https://licitacionesalerta.es/licitacion/fb-292026-el-objeto-del-contrato-es-el-servicio-integral-de-consultoria-y-de-auditoria?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "FC-2026-001",
+    "titulo": "Suministro de equipamiento científico-técnico para el Laboratorio para el Ensayo y la Caracterización de la Reacción al Fuego de Materiales Avanzados (FIRELAB).",
+    "organo_contratacion": "Presidencia de la Fundación C.I.A.C. Centro de Innovación Andaluz para la Construcción Sostenible",
+    "provincia": [
+      "Córdoba"
+    ],
+    "presupuesto_sin_iva": 335000,
+    "importe_total_con_iva": 405350,
+    "fecha_limite": "2027-01-25",
+    "hora_limite": "14:00:00",
+    "cpvs": [
+      "38540000",
+      "38000000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TOkHuzRrtKoUqXM96WStVA%3D%3D",
+    "slug": "fc-2026-001-suministro-de-equipamiento-cientifico-tecnico-para-el-laboratorio-para-el-ensayo",
+    "url": "https://licitacionesalerta.es/licitacion/fc-2026-001-suministro-de-equipamiento-cientifico-tecnico-para-el-laboratorio-para-el-ensayo?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "FC2026/226",
@@ -253214,24 +253447,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=btGBy%2By36cuOUi78BmzhOQ%3D%3D",
     "slug": "p4109200h-2026-6942-suministro-e-instalacion-de-equipos-de-climatizacion-en-edificios-municipales",
     "url": "https://licitacionesalerta.es/licitacion/p4109200h-2026-6942-suministro-e-instalacion-de-equipos-de-climatizacion-en-edificios-municipales?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "P4109900C-2026/000011-PCAS",
-    "titulo": "Actuación de mejora del espacio público mediante la implantación de área de juegos infantiles en distintos enclaves del municipio.",
-    "organo_contratacion": "Alcaldía del Ayuntamiento de Villanueva del Río y Minas",
-    "provincia": [
-      "Sevilla"
-    ],
-    "presupuesto_sin_iva": 25004.52,
-    "importe_total_con_iva": 30255.47,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "14:00:00",
-    "cpvs": [
-      "37535200"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O%2BMj5g7NYKesNfRW6APEDw%3D%3D",
-    "slug": "p4109900c-2026000011-pcas-actuacion-de-mejora-del-espacio-publico-mediante-la-implantacion-de-area-de",
-    "url": "https://licitacionesalerta.es/licitacion/p4109900c-2026000011-pcas-actuacion-de-mejora-del-espacio-publico-mediante-la-implantacion-de-area-de?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "P4110400A-2026/000085-PAAB",
@@ -270410,24 +270625,6 @@
     "url": "https://licitacionesalerta.es/licitacion/rmu-422026-suministro-de-lamparas-y-repuestos-para-ayudas-visuales-y-torres-de-iluminacion?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "RS6O-183/2026 - L1",
-    "titulo": "Suministro de zumos, leche y batidos, y otras bebidas a los Centros Doctor Esquerdo Y Hogar Provincial Antonio Fernández Valenzuela, dependientes de la Excma. Diputación Provincial de Alicante. Lote 1: Suministro de zumos al centro Hogar Provincial Antonio Fernández Valenzuela.",
-    "organo_contratacion": "Presidencia de la Diputación Provincial de Alicante",
-    "provincia": [
-      "Alicante"
-    ],
-    "presupuesto_sin_iva": 21780,
-    "importe_total_con_iva": 23958,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "15321000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ieHQkPm5g1WcCF8sV%2BqtYA%3D%3D",
-    "slug": "rs6o-1832026-l1-suministro-de-zumos-leche-y-batidos-y-otras-bebidas-a-los-centros-doctor",
-    "url": "https://licitacionesalerta.es/licitacion/rs6o-1832026-l1-suministro-de-zumos-leche-y-batidos-y-otras-bebidas-a-los-centros-doctor?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "RS6O-183/2026 - L2",
     "titulo": "Suministro de zumos, leche y batidos, y otras bebidas a los Centros Doctor Esquerdo Y Hogar Provincial Antonio Fernández Valenzuela, dependientes de la Excma. Diputación Provincial de Alicante. Lote 2: Suministro de leche y batidos al centro Hogar Provincial Antonio Fernández Valenzuela.",
     "organo_contratacion": "Presidencia de la Diputación Provincial de Alicante",
@@ -276611,24 +276808,6 @@
     "url": "https://licitacionesalerta.es/licitacion/se512026-servicio-para-la-prevencion-y-control-de-la-legionelosis-en-los-centros-y?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "SE7/2026",
-    "titulo": "Servicio de secuenciación de exoma en muestras de DNA de pacientes derivados a la Unidad de Consejo Genético de Cáncer Hereditario de la Fundación de Investigación del Cáncer de la Universidad de Salamanca",
-    "organo_contratacion": "Presidencia del Patronato de la Fundación de Investigación del Cancer de la Universidad de Salamanca",
-    "provincia": [
-      "Salamanca"
-    ],
-    "presupuesto_sin_iva": 90000,
-    "importe_total_con_iva": 108900,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "73110000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eTxuczwp4v4Xhk1FZxEyvw%3D%3D",
-    "slug": "se72026-servicio-de-secuenciacion-de-exoma-en-muestras-de-dna-de-pacientes-derivados-a",
-    "url": "https://licitacionesalerta.es/licitacion/se72026-servicio-de-secuenciacion-de-exoma-en-muestras-de-dna-de-pacientes-derivados-a?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "SEC 010/2026-2224",
     "titulo": "Obra que comprende redacción de proyecto y ejecución de obra de acondicionamiento de tramo urbano del arroyo de Salar en su margen derecho",
     "organo_contratacion": "Alcaldía del Ayuntamiento de Salar",
@@ -277490,6 +277669,24 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eOLR8UEOQEc%2Bk2oCbDosIw%3D%3D",
     "slug": "ser-26-0400-osa-fisioterapia-en-centro-ambulatorio-a-la-poblacion-protegida-de-umivale-activa",
     "url": "https://licitacionesalerta.es/licitacion/ser-26-0400-osa-fisioterapia-en-centro-ambulatorio-a-la-poblacion-protegida-de-umivale-activa?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
+  },
+  {
+    "expediente_id": "SER-26-0401-OSA",
+    "titulo": "Contrato de servicios de Asistencia Sanitaria en régimen hospitalario a la población protegida de umivale Activa, MCSS nº 3 en la localidad de Benalmádena (Málaga)",
+    "organo_contratacion": "Gerencia umivale Activa, Mutua Colaboradora con la Seguridad Social número 3",
+    "provincia": [
+      "Málaga"
+    ],
+    "presupuesto_sin_iva": 529974.8,
+    "importe_total_con_iva": 529974.8,
+    "fecha_limite": "2027-02-01",
+    "hora_limite": "14:00:00",
+    "cpvs": [
+      "85120000"
+    ],
+    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5fAC9eJJ21sUqXM96WStVA%3D%3D",
+    "slug": "ser-26-0401-osa-asistencia-sanitaria-en-regimen-hospitalario-a-la-poblacion-protegida-de-umivale",
+    "url": "https://licitacionesalerta.es/licitacion/ser-26-0401-osa-asistencia-sanitaria-en-regimen-hospitalario-a-la-poblacion-protegida-de-umivale?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "SER-26-0403-OSA",
@@ -281613,24 +281810,6 @@
     "url": "https://licitacionesalerta.es/licitacion/su13826005226-adquisicion-y-puesta-en-funcionamiento-de-un-equipo-de-cromatografia-liquida?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
-    "expediente_id": "SU13826005229",
-    "titulo": "Suministro de cesión de derechos de uso sobre el software signals chemdraw",
-    "organo_contratacion": "Gerencia de la Universidad de Castilla-La Mancha",
-    "provincia": [
-      "Ciudad Real"
-    ],
-    "presupuesto_sin_iva": 58200,
-    "importe_total_con_iva": 70422,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "48218000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XDbYtxm3%2FlOFQ%2FlhRK79lA%3D%3D",
-    "slug": "su13826005229-suministro-de-cesion-de-derechos-de-uso-sobre-el-software-signals-chemdraw",
-    "url": "https://licitacionesalerta.es/licitacion/su13826005229-suministro-de-cesion-de-derechos-de-uso-sobre-el-software-signals-chemdraw?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
     "expediente_id": "SU2026/41",
     "titulo": "Suministro de equipos de protección individual y colectiva para dotación de los trabajadores municipales del Ayuntamiento de Cartagena.",
     "organo_contratacion": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
@@ -282361,24 +282540,6 @@
     "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0fTqw%2FGZ7ksS7pcxhTeWOg%3D%3D",
     "slug": "sum20260000217631-suministro-de-papeletas-oficiales-de-votacion-sobres-e-impresos-electorales-con",
     "url": "https://licitacionesalerta.es/licitacion/sum20260000217631-suministro-de-papeletas-oficiales-de-votacion-sobres-e-impresos-electorales-con?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
-  },
-  {
-    "expediente_id": "SUM/2026/0000221422",
-    "titulo": "El presente contrato tiene por objeto el suministro de mobiliario escolar destinado a los centros docentes públicos de Educación Primaria dependientes de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes del Gobierno de Canarias",
-    "organo_contratacion": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
-    "provincia": [
-      "Santa Cruz de Tenerife"
-    ],
-    "presupuesto_sin_iva": 840514,
-    "importe_total_con_iva": 865729.42,
-    "fecha_limite": "2026-12-26",
-    "hora_limite": "23:59:00",
-    "cpvs": [
-      "39160000"
-    ],
-    "enlace_oficial": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hq3A28cdFS07%2B9FIQYNjeQ%3D%3D",
-    "slug": "sum20260000221422-el-presente-contrato-tiene-por-objeto-el-suministro-de-mobiliario-escolar",
-    "url": "https://licitacionesalerta.es/licitacion/sum20260000221422-el-presente-contrato-tiene-por-objeto-el-suministro-de-mobiliario-escolar?utm_source=github&utm_medium=dataset&utm_campaign=licitaciones"
   },
   {
     "expediente_id": "SUM/2026/0000221815",
@@ -284430,29 +284591,29 @@
     "hora_limite": "14:00:00",
     "cpvs": [
       "71312000",
-      "71520000",
+      "71351914",
       "71300000",
-      "71311210",
-      "71322200",
-      "71311220",
       "71311300",
       "71314000",
-      "71311200",
-      "71317210",
-      "71351900",
-      "71351914",
-      "71335000",
-      "71400000",
-      "71245000",
-      "71247000",
-      "71315000",
-      "71321000",
-      "71317100",
       "71318000",
-      "71350000",
-      "71351500",
       "71351220",
+      "71311200",
+      "71321000",
+      "71350000",
+      "71317100",
+      "71317210",
+      "71400000",
+      "71311220",
+      "71351500",
+      "71351900",
+      "71520000",
+      "71311210",
+      "71322200",
+      "71245000",
+      "71315000",
+      "71335000",
       "71242000",
+      "71247000",
       "71631400",
       "71351611",
       "71540000",
